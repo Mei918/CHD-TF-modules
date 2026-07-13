@@ -1,0 +1,11 @@
+# Core scientific-Python stack
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+matplotlib>=3.6
+seaborn>=0.12
+networkx>=2.8
+
+# External-validation step (scripts/08_external_validation.py)
+anndata>=0.9
+cellxgene-census>=1.10

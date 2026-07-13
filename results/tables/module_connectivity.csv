@@ -1,0 +1,151 @@
+module,rank,compound,pubchem_id,cell_id,score,dose,pert_id
+M1: Cardiac-fate core,1,,10109823,PHH,0.0622,10.0,BRD-A60245366
+M1: Cardiac-fate core,2,"""""""2-[(chloroacetyl)(3,4-dimethylphenyl)amino]-N-cyclohexyl-2-pyridin-3-ylacetamide""""""",4381125,A549,0.0489,10.0,BRD-A76490030
+M1: Cardiac-fate core,3,KM 00927,2819152,PHH,0.0444,10.0,BRD-K85493820
+M1: Cardiac-fate core,4,torin-2,51358113,HEPG2,0.0444,3.33,BRD-K68174511
+M1: Cardiac-fate core,5,KIN001-043,,SKBR3,0.0444,10,BRD-K44100512
+M1: Cardiac-fate core,6,SB-216763,176158,A375,0.0444,10,BRD-K59184148
+M1: Cardiac-fate core,7,HKI-272,9915743,A375,0.04,10.0,BRD-K85606544
+M1: Cardiac-fate core,8,HKI-272,9915743,COV644,0.04,10.0,BRD-K85606544
+M1: Cardiac-fate core,9,S1120,6442177,PHH,0.04,10.0,BRD-K13514097
+M1: Cardiac-fate core,10,PFI-1,,HEPG2,0.04,10,BRD-K13094524
+M1: Cardiac-fate core,11,alvocidib,5287969,LNCAP,0.04,1.11,BRD-K87909389
+M1: Cardiac-fate core,12,CGP-60474,644215,LNCAP,0.04,0.12,BRD-K79090631
+M1: Cardiac-fate core,13,alvocidib,5287969,LNCAP,0.04,10,BRD-K87909389
+M1: Cardiac-fate core,14,afatinib,22225683,PC3,0.04,10,BRD-A58767537
+M1: Cardiac-fate core,15,radicicol,5311380,SKBR3,0.04,3.33,BRD-A39996500
+M1: Cardiac-fate core,16,Na-Tosyl-Phe Chloromethyl Ketone,25044204,HA1E,0.0356,10.0,BRD-K50311478
+M1: Cardiac-fate core,17,wortmannin,5691,WSUDLCL2,0.0356,10.0,BRD-A75409952
+M1: Cardiac-fate core,18,"""""""2-(6,6-dimethoxy-3-oxocyclohexa-1,4-dienylcarbamoyl)phenyl acetate GNFk-3""""""",12043281,A375,0.0356,10.0,BRD-K88198340
+M1: Cardiac-fate core,19,"""""""2-[(chloroacetyl)(3,4-dimethylphenyl)amino]-N-cyclohexyl-2-pyridin-3-ylacetamide""""""",4381125,PC3,0.0356,10.0,BRD-A76490030
+M1: Cardiac-fate core,20,HY-10459,11713159,A549,0.0356,10.0,BRD-K99545815
+M1: Cardiac-fate core,21,EI-215,5614,PHH,0.0356,10.0,BRD-K40255344
+M1: Cardiac-fate core,22,foretinib,42642645,A375,0.0356,3.33,BRD-K03449891
+M1: Cardiac-fate core,23,pelitinib,6445562,A549,0.0356,10,BRD-K08799216
+M1: Cardiac-fate core,24,saracatinib,,HEPG2,0.0356,3.33,BRD-U07805514
+M1: Cardiac-fate core,25,PD-0325901,9826528,HEPG2,0.0356,10,BRD-K49865102
+M1: Cardiac-fate core,26,alvocidib,5287969,HME1,0.0356,1.11,BRD-K87909389
+M1: Cardiac-fate core,27,BMS-387032,3025986,HME1,0.0356,3.33,BRD-K43389698
+M1: Cardiac-fate core,28,afatinib,22225683,HT29,0.0356,10,BRD-A58767537
+M1: Cardiac-fate core,29,alvocidib,5287969,LNCAP,0.0356,3.33,BRD-K87909389
+M1: Cardiac-fate core,30,AT-7519,11338033,MCF10A,0.0356,3.33,BRD-K13390322
+M1: Cardiac-fate core,31,BMS-387032,3025986,MDAMB231,0.0356,10,BRD-K43389698
+M1: Cardiac-fate core,32,A443654,,MDAMB231,0.0356,3.33,BRD-K88573743
+M1: Cardiac-fate core,33,CGP-60474,644215,MDAMB231,0.0356,3.33,BRD-K79090631
+M1: Cardiac-fate core,34,alvocidib,5287969,MDAMB231,0.0356,0.12,BRD-K87909389
+M1: Cardiac-fate core,35,JW-7-24-1,69923936,MDAMB231,0.0356,10,BRD-K57282030
+M1: Cardiac-fate core,36,KIN001-043,,SKBR3,0.0356,1.11,BRD-K44100512
+M1: Cardiac-fate core,37,CHIR-99021,9956119,SKBR3,0.0356,10,BRD-K16189898
+M1: Cardiac-fate core,38,BMS-387032,3025986,SKBR3,0.0356,0.37,BRD-K43389698
+M1: Cardiac-fate core,39,JNK-9L,59588070,SKBR3,0.0356,10,BRD-K19220233
+M1: Cardiac-fate core,40,AG-879,5353385,HCC515,0.0311,10.0,BRD-K59469039
+M1: Cardiac-fate core,41,U 99194 maleate,11957713,HA1E,0.0311,10.0,BRD-K70281171
+M1: Cardiac-fate core,42,GF 109203X,2396,A375,0.0311,10.0,BRD-K31342827
+M1: Cardiac-fate core,43,BNTX maleate,44369694,A549,0.0311,10.0,BRD-A55484088
+M1: Cardiac-fate core,44,,10127622,HEPG2,0.0311,80.0,BRD-K57080016
+M1: Cardiac-fate core,45,,7326481,NCIH2073,0.0311,48.0,BRD-K86574132
+M1: Cardiac-fate core,46,MLN2238,25183872,RMGI,0.0311,10.0,BRD-K78659596
+M1: Cardiac-fate core,47,Arachidonyl trifluoro-methyl ketone,5280436,SNGM,0.0311,80.0,BRD-K07303502
+M1: Cardiac-fate core,48,wortmannin,5691,SW620,0.0311,10.0,BRD-A75409952
+M1: Cardiac-fate core,49,MLN2238,25183872,VCAP,0.0311,10.0,BRD-K78659596
+M1: Cardiac-fate core,50,NCGC00185837-02,44820554,A549,0.0311,10.0,BRD-K33305493
+M2: Coactivator / signaling-patterning,1,Narciclasine,72376,PC3,0.0841,10.0,BRD-K06792661
+M2: Coactivator / signaling-patterning,2,,2391,MCF7,0.0701,10.0,BRD-K39987650
+M2: Coactivator / signaling-patterning,3,,4605,HT29,0.0701,10.0,BRD-A46747628
+M2: Coactivator / signaling-patterning,4,480743.cdx,19582717,A375,0.0654,80.0,BRD-K53903639
+M2: Coactivator / signaling-patterning,5,EI-293,1830,ASC,0.0654,10.0,BRD-A18497530
+M2: Coactivator / signaling-patterning,6,,,PC3,0.0654,10.0,BRD-U86922168
+M2: Coactivator / signaling-patterning,7,,44507260,MCF7,0.0654,10.0,BRD-K49010888
+M2: Coactivator / signaling-patterning,8,,44506906,VCAP,0.0654,10.0,BRD-K02562327
+M2: Coactivator / signaling-patterning,9,Homoharringtonine,285033,PC3,0.0607,10.0,BRD-K76674262
+M2: Coactivator / signaling-patterning,10,ARP 101,11292680,MCF7,0.0607,10.0,BRD-K73395020
+M2: Coactivator / signaling-patterning,11,ARP 101,11292680,VCAP,0.0607,10.0,BRD-K73395020
+M2: Coactivator / signaling-patterning,12,7241-4207,5056826,MCF7,0.0607,10.0,BRD-K69852452
+M2: Coactivator / signaling-patterning,13,,59588070,VCAP,0.0607,10.0,BRD-K19220233
+M2: Coactivator / signaling-patterning,14,,4605,A549,0.0607,10.0,BRD-A46747628
+M2: Coactivator / signaling-patterning,15,,9547215,HT29,0.0607,10.0,BRD-K63606607
+M2: Coactivator / signaling-patterning,16,,6185,MCF7,0.0607,10.0,BRD-K84595254
+M2: Coactivator / signaling-patterning,17,digoxin,30322,HT29,0.0607,10.0,BRD-A75144621
+M2: Coactivator / signaling-patterning,18,manumycin A,44483259,A375,0.0561,10.0,BRD-K78599730
+M2: Coactivator / signaling-patterning,19,Arachidonyl trifluoro-methyl ketone,5280436,A375,0.0561,80.0,BRD-K07303502
+M2: Coactivator / signaling-patterning,20,piperlongumine (HPLC),637858,A375,0.0561,10.0,BRD-K24132293
+M2: Coactivator / signaling-patterning,21,Arachidonyl trifluoro-methyl ketone,5280436,HA1E,0.0561,80.0,BRD-K07303502
+M2: Coactivator / signaling-patterning,22,,25195294,MCF7,0.0561,10.0,BRD-K04853698
+M2: Coactivator / signaling-patterning,23,manumycin A,73707404,PC3,0.0561,10.0,BRD-A77216878
+M2: Coactivator / signaling-patterning,24,,1285940,PC3,0.0561,20.0,BRD-K68548958
+M2: Coactivator / signaling-patterning,25,NCGC00188535-01,44640136,PC3,0.0561,10.0,BRD-A93942655
+M2: Coactivator / signaling-patterning,26,S1122,9865515,PC3,0.0561,10.0,BRD-K16485616
+M2: Coactivator / signaling-patterning,27,,,VCAP,0.0561,10.0,BRD-U86922168
+M2: Coactivator / signaling-patterning,28,,23891514,MCF7,0.0561,10.0,BRD-K77877933
+M2: Coactivator / signaling-patterning,29,mocetinostat,9865515,MCF7,0.0561,10,BRD-K16485616
+M2: Coactivator / signaling-patterning,30,afatinib,22225683,HME1,0.0561,0.04,BRD-A58767537
+M2: Coactivator / signaling-patterning,31,withaferin-a,265237,HME1,0.0561,3.33,BRD-K88378636
+M2: Coactivator / signaling-patterning,32,AZD-5438,16747683,HME1,0.0561,10,BRD-K72414522
+M2: Coactivator / signaling-patterning,33,BNTX maleate,44369694,A375,0.0514,10.0,BRD-A55484088
+M2: Coactivator / signaling-patterning,34,cercosporin,2674,A375,0.0514,10.0,BRD-A78360835
+M2: Coactivator / signaling-patterning,35,manumycin A,44483259,A375,0.0514,9.08,BRD-K78599730
+M2: Coactivator / signaling-patterning,36,TL_HRAS26,49766530,A673,0.0514,10.0,BRD-K01877528
+M2: Coactivator / signaling-patterning,37,,25195294,HT29,0.0514,10.0,BRD-K04853698
+M2: Coactivator / signaling-patterning,38,IMD 0354,5081913,MCF7,0.0514,10.0,BRD-K74305673
+M2: Coactivator / signaling-patterning,39,UNC0321,46901937,NCIH1694,0.0514,10.0,BRD-K74236984
+M2: Coactivator / signaling-patterning,40,,135411,PC3,0.0514,11.1,BRD-K28907958
+M2: Coactivator / signaling-patterning,41,,659101,PC3,0.0514,10.0,BRD-K92317137
+M2: Coactivator / signaling-patterning,42,"Ingenol 3, 20-dibenzoate",5225086,RMUGS,0.0514,10.0,BRD-A52650764
+M2: Coactivator / signaling-patterning,43,Narciclasine,72376,SKMEL28,0.0514,10.0,BRD-K06792661
+M2: Coactivator / signaling-patterning,44,curcubitacin I,73707401,SW480,0.0514,10.0,BRD-A28105619
+M2: Coactivator / signaling-patterning,45,MENADIONE,4055,U937,0.0514,10.0,BRD-K78126613
+M2: Coactivator / signaling-patterning,46,4-Demethoxydaunorubicin hydrochloride (65),42594,VCAP,0.0514,0.08,BRD-A71390734
+M2: Coactivator / signaling-patterning,47,480743.cdx,19582717,VCAP,0.0514,80.0,BRD-K53903639
+M2: Coactivator / signaling-patterning,48,piperlongumine (HPLC),637858,WSUDLCL2,0.0514,10.0,BRD-K24132293
+M2: Coactivator / signaling-patterning,49,NCGC00188535-01,44640136,A375,0.0514,10.0,BRD-A93942655
+M2: Coactivator / signaling-patterning,50,2-morpholino-9-(thiophen-3-yl)-N-((5-(trifluoromethyl)-1H-benzo[d]imidazol-2-yl)methyl)-9H-purin-6-amine,45100452,VCAP,0.0514,10.0,BRD-K79222491
+M3: Mesendoderm / TGF-β,1,Tyrphostin AG 1478,2051,HA1E,0.1183,56.78,BRD-K68336408
+M3: Mesendoderm / TGF-β,2,radicicol,5311380,HA1E,0.1183,1.11,BRD-A39996500
+M3: Mesendoderm / TGF-β,3,89671,5353446,HA1E,0.1124,0.09,BRD-A31107743
+M3: Mesendoderm / TGF-β,4,AG14361,9840076,HA1E,0.1124,25.0,BRD-K00615600
+M3: Mesendoderm / TGF-β,5,radicicol,5311380,HA1E,0.1124,3.33,BRD-A39996500
+M3: Mesendoderm / TGF-β,6,SB 431542,4521392,HA1E,0.1065,10.0,BRD-K67298865
+M3: Mesendoderm / TGF-β,7,"15-Deoxy-?12,14-prostaglandin J2",12068863,HA1E,0.1065,10.0,BRD-K61033289
+M3: Mesendoderm / TGF-β,8,,659101,HA1E,0.1006,10.0,BRD-K92317137
+M3: Mesendoderm / TGF-β,9,radicicol,5311380,HA1E,0.1006,1.11,BRD-A39996500
+M3: Mesendoderm / TGF-β,10,JNK-9L,59588070,HA1E,0.1006,0.37,BRD-K19220233
+M3: Mesendoderm / TGF-β,11,PALDA,16759163,HA1E,0.0947,10.0,BRD-K21064560
+M3: Mesendoderm / TGF-β,12,Importazole,2949965,HA1E,0.0888,60.0,BRD-A02481876
+M3: Mesendoderm / TGF-β,13,PK-11195,1345,HA1E,0.0888,160.0,BRD-A41451487
+M3: Mesendoderm / TGF-β,14,PNU 74654,9836739,HA1E,0.0888,80.0,BRD-K30707190
+M3: Mesendoderm / TGF-β,15,MK-0591,60923,HA1E,0.0888,80.0,BRD-K39503511
+M3: Mesendoderm / TGF-β,16,,20345,HA1E,0.0888,10.0,BRD-K94325918
+M3: Mesendoderm / TGF-β,17,,665013,HA1E,0.0888,10.0,BRD-K05153001
+M3: Mesendoderm / TGF-β,18,radicicol,5311380,HA1E,0.0888,3.33,BRD-A39996500
+M3: Mesendoderm / TGF-β,19,geldanamycin,13017911,HA1E,0.0888,1.11,BRD-A19500257
+M3: Mesendoderm / TGF-β,20,SB-525334,9967941,HA1E,0.0888,3.33,BRD-K37720887
+M3: Mesendoderm / TGF-β,21,NVP-BGT226,,HA1E,0.0888,1.11,BRD-K29415052
+M3: Mesendoderm / TGF-β,22,OSI-930,9868037,HA1E,0.0888,1.11,BRD-K25340465
+M3: Mesendoderm / TGF-β,23,Parthenolide,6473881,HA1E,0.0828,10.0,BRD-K98548675
+M3: Mesendoderm / TGF-β,24,LY-2183240,11507802,HA1E,0.0828,10.0,BRD-K37865504
+M3: Mesendoderm / TGF-β,25,BI-2536,,HA1E,0.0828,10,BRD-U70626184
+M3: Mesendoderm / TGF-β,26,geldanamycin,13017911,HA1E,0.0828,10,BRD-A19500257
+M3: Mesendoderm / TGF-β,27,NVP-AUY922,,HA1E,0.0828,10,BRD-K65182930
+M3: Mesendoderm / TGF-β,28,geldanamycin,13017911,HA1E,0.0828,3.33,BRD-A19500257
+M3: Mesendoderm / TGF-β,29,NVP-AUY922,,HA1E,0.0828,0.12,BRD-K65182930
+M3: Mesendoderm / TGF-β,30,geldanamycin,13017911,HA1E,0.0828,0.37,BRD-A19500257
+M3: Mesendoderm / TGF-β,31,radicicol,5311380,HME1,0.0828,3.33,BRD-A39996500
+M3: Mesendoderm / TGF-β,32,withaferin-a,265237,HME1,0.0828,0.37,BRD-K88378636
+M3: Mesendoderm / TGF-β,33,SSR 69071,9872438,HA1E,0.0769,10.0,BRD-K72895815
+M3: Mesendoderm / TGF-β,34,geldanamycin,13017911,HA1E,0.0769,10.0,BRD-A19500257
+M3: Mesendoderm / TGF-β,35,thiazolopyrimidine,5758458,HA1E,0.0769,40.0,BRD-A75517195
+M3: Mesendoderm / TGF-β,36,17757146,17757146,HA1E,0.0769,0.35,BRD-K05402890
+M3: Mesendoderm / TGF-β,37,SID 26681509,44456237,HA1E,0.0769,88.8,BRD-K08417745
+M3: Mesendoderm / TGF-β,38,DG-041,11296282,HA1E,0.0769,40.0,BRD-K33272502
+M3: Mesendoderm / TGF-β,39,BX-795,10077147,HA1E,0.0769,10.0,BRD-K47983010
+M3: Mesendoderm / TGF-β,40,,613000,HA1E,0.0769,40.0,BRD-K89329876
+M3: Mesendoderm / TGF-β,41,,761523,NCIH1694,0.0769,80.0,BRD-K09635314
+M3: Mesendoderm / TGF-β,42,XMD16-144,,HA1E,0.0769,3.33,BRD-U64521890
+M3: Mesendoderm / TGF-β,43,geldanamycin,13017911,HA1E,0.0769,3.33,BRD-A19500257
+M3: Mesendoderm / TGF-β,44,tanespimycin,73707384,HA1E,0.0769,10,BRD-A61304759
+M3: Mesendoderm / TGF-β,45,geldanamycin,13017911,HA1E,0.071,10.0,BRD-A19500257
+M3: Mesendoderm / TGF-β,46,CMPD-1,11382492,HA1E,0.071,10.0,BRD-K54095730
+M3: Mesendoderm / TGF-β,47,FK506,24140138,HA1E,0.071,22.2,BRD-K08845546
+M3: Mesendoderm / TGF-β,48,(-)-Gallocatechin gallate,199472,HA1E,0.071,88.8,BRD-K19216856
+M3: Mesendoderm / TGF-β,49,,5282054,HA1E,0.071,44.4,BRD-K52075040
+M3: Mesendoderm / TGF-β,50,528116.cdx,10275789,PC3,0.071,0.09,BRD-K49371609

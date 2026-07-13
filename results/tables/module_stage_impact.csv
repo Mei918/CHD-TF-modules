@@ -1,0 +1,16 @@
+module,stage,mean_log2fc,n_markers_hit
+M1: Cardiac-fate core,Pluripotency,0.4737887072826079,3
+M1: Cardiac-fate core,Primitive streak / Mesendoderm,1.0663968253140064,4
+M1: Cardiac-fate core,Cardiac mesoderm,0.498450879845737,5
+M1: Cardiac-fate core,Cardiac progenitor,-0.6202960080154255,6
+M1: Cardiac-fate core,Cardiomyocyte (structural/functional),-0.961204490938581,9
+M2: Coactivator / signaling-patterning,Pluripotency,0.564050830489568,1
+M2: Coactivator / signaling-patterning,Primitive streak / Mesendoderm,,0
+M2: Coactivator / signaling-patterning,Cardiac mesoderm,0.14650855946019783,3
+M2: Coactivator / signaling-patterning,Cardiac progenitor,-0.050377234285371525,3
+M2: Coactivator / signaling-patterning,Cardiomyocyte (structural/functional),0.40926075778047666,9
+M3: Mesendoderm / TGF-β,Pluripotency,-0.7631365061862,1
+M3: Mesendoderm / TGF-β,Primitive streak / Mesendoderm,1.0824644415308708,2
+M3: Mesendoderm / TGF-β,Cardiac mesoderm,0.45304639624128046,4
+M3: Mesendoderm / TGF-β,Cardiac progenitor,-0.10052502166506229,4
+M3: Mesendoderm / TGF-β,Cardiomyocyte (structural/functional),-0.5299131087017215,9

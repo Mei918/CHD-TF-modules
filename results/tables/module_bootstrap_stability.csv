@@ -1,0 +1,27 @@
+TF,module,bootstrap_stability
+CHD7,M1: Cardiac-fate core,1.0
+HAND2,M1: Cardiac-fate core,1.0
+ISL1,M1: Cardiac-fate core,1.0
+KDM5B,M1: Cardiac-fate core,1.0
+MEF2A,M1: Cardiac-fate core,1.0
+MEF2C,M1: Cardiac-fate core,1.0
+NKX2-5,M1: Cardiac-fate core,1.0
+SMAD4,M1: Cardiac-fate core,1.0
+TBX20,M1: Cardiac-fate core,1.0
+TBX5,M1: Cardiac-fate core,1.0
+CITED2,M2: Coactivator / signaling-patterning,0.868
+CREBBP,M2: Coactivator / signaling-patterning,0.868
+EP300,M2: Coactivator / signaling-patterning,0.868
+FOXH1,M2: Coactivator / signaling-patterning,0.868
+LZTR1,M2: Coactivator / signaling-patterning,0.868
+LZTS1,M2: Coactivator / signaling-patterning,0.868
+MEIS1,M2: Coactivator / signaling-patterning,0.868
+MYRF,M2: Coactivator / signaling-patterning,0.868
+PITX2,M2: Coactivator / signaling-patterning,0.868
+SMAD6,M2: Coactivator / signaling-patterning,0.868
+ZNF425,M2: Coactivator / signaling-patterning,0.868
+GATA6,M2: Coactivator / signaling-patterning,0.422
+SMAD2,M2: Coactivator / signaling-patterning,0.065
+GATA4,M3: Mesendoderm / TGF-β,0.53
+SMAD3,M3: Mesendoderm / TGF-β,0.473
+EOMES,M3: Mesendoderm / TGF-β,0.118

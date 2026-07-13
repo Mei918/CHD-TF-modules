@@ -1,0 +1,14 @@
+# Large / non-redistributed raw inputs
+data/Figure5_filtered_df.csv
+data/prenatal_heart_moduleTFs.h5ad
+*.h5ad
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+env/
+
+# OS
+.DS_Store

@@ -68,72 +68,7 @@ def apply_figure_style(*, frame="open", font=None, sizes=(8, 7, 6), grid=False):
     mpl.rcParams.update(rc)
 
 
-# Load tf_signatures.csv (need to rebuild from filtered_df and annotation)
-# Load required data
-tf_sig = pd.read_csv("tf_signatures.csv")
-mod_df = pd.read_csv('results/tables/tf_modules.csv')
-
-name_map = {2: 'M1: Cardiac-fate core', 1: 'M2: Coactivator / signaling-patterning', 3: 'M3: Mesendoderm / TGF-β'}
-mod_members = {m: mod_df[mod_df['module'] == m]['TF'].tolist() for m in mod_df['module'].unique()}
-
-import re
-ribo = re.compile(r'^(RPS|RPL|MRPS|MRPL|EEF|EIF)\d')
-
-
-def clean(genes):
-    return [g for g in genes if not ribo.match(str(g))]
-
-
-def module_genes(tf_list, direction='up', min_tfs=2):
-    sub = tf_sig[tf_sig['TF'].isin(tf_list)]
-    if direction == 'up':
-        sub = sub[sub['log2fc'] > 0]
-    else:
-        sub = sub[sub['log2fc'] < 0]
-    c = sub.groupby('gene_names')['TF'].nunique()
-    return c[c >= min_tfs].index.tolist()
-
-
-mod_gene_sets2 = {}
-for m, tfl in mod_members.items():
-    mt = 3 if 'Cardiac-fate' in m else 2
-    up = clean(module_genes(tfl, 'up', mt))
-    dn = clean(module_genes(tfl, 'down', mt))
-    mod_gene_sets2[m] = {'up': up, 'down': dn}
-    print(f"{m}: up={len(up)} down={len(dn)}")
-
-
-def post_json(url, payload, timeout=90):
-    req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={'content-type': 'application/json'})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.status, json.loads(r.read())
-    except Exception as e:
-        return "EXC", str(e)[:200]
-
-
-def l1000(up, dn, agg):
-    payload = {"data": {"upGenes": up[:150], "dnGenes": dn[:150]},
-               "config": {"aggravate": agg, "searchMethod": "geneSet", "share": False, "combination": False, "db-version": "latest"}}
-    for i in range(3):
-        st, res = post_json("https://maayanlab.cloud/L1000CDS2/query", payload)
-        if st == 200 and isinstance(res, dict):
-            return res.get('topMeta', [])
-        time.sleep(2 * (i + 1))
-    return []
-
-
-mod_hits = []
-for m, gs in mod_gene_sets2.items():
-    up, dn = gs['up'], gs['down']
-    hits = l1000(up, dn, False)
-    for rank, h in enumerate(hits):
-        mod_hits.append(dict(module=m, rank=rank + 1, compound=h.get('pert_desc'),
-                             pubchem_id=h.get('pubchem_id'), cell_id=h.get('cell_id'), score=h.get('score'),
-                             dose=h.get('pert_dose'), pert_id=h.get('pert_id')))
-    print(f"{m}: {len(hits)} reversal hits")
-
-mh = pd.DataFrame(mod_hits)
+mh = pd.read_csv('results/tables/module_connectivity.csv')
 mh['compound'] = mh['compound'].replace('-666', np.nan)
 
 moa = {
@@ -184,7 +119,7 @@ for n in [2, 5, 10]:
     ax.scatter([], [], s=n * 60, c='grey', edgecolor='k', lw=0.5, label=str(n))
 ax.legend(title="signatures", loc='upper right', bbox_to_anchor=(1.42, 1.0), fontsize=6.5, title_fontsize=6.5, frameon=False)
 ax.set_title("Module-specific drug-class connectivity", fontsize=9)
-fig.text(0.5, -0.10, "HSP90 inhibitors specifically reverse the mesendoderm/TGF-β module (M3); kinase inhibitors (PI3K/MEK/CDK) target the cardiac-fate core (M1).", ha='center', fontsize=5.3, color=META_GREY, wrap=True)
+fig.text(0.5, -0.10, "HSP90-inhibitor signatures are concentrated in the mesendoderm/TGF-β module (M3), with weaker hits also present in M1.", ha='center', fontsize=5.3, color=META_GREY, wrap=True)
 fig.tight_layout()
-fig.savefig("results/figures/fig_module_drug_classes.png", dpi=200, bbox_inches='tight')
+fig.savefig("results/figures/fig06_module_drug_classes.png", dpi=200, bbox_inches='tight')
 print("re-saved")

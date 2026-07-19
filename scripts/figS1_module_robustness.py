@@ -85,11 +85,11 @@ def silhouette_precomputed(D, labels):
 
 
 # Load data
-tf_sig = pd.read_csv("tf_signatures.csv")
+tf_sig = pd.read_csv("results/tables/tf_signatures.csv")
 
 # Build TF x gene signed matrix
-conn = pd.read_csv("connectivity_scores.csv")
-tf26 = sorted(conn['TF'].unique())
+mod_df = pd.read_csv("results/tables/tf_modules.csv")
+tf26 = sorted(mod_df['TF'].unique())
 
 mat = tf_sig.pivot_table(index='TF', columns='gene_names', values='log2fc', aggfunc='first')
 mat26 = mat.loc[[t for t in tf26 if t in mat.index]]
@@ -115,9 +115,6 @@ np.fill_diagonal(D, 0.0)
 D = (D + D.T) / 2
 cond = squareform(D, checks=False)
 Z = linkage(cond, method='average')
-
-# Load module assignments
-mod_df = pd.read_csv("tf_modules.csv")
 
 # Dendrogram order
 dn = dendrogram(Z, labels=tfs, no_plot=True)

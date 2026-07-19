@@ -78,9 +78,12 @@ def post_json(url, payload, timeout=90):
         return "EXC", str(e)[:200]
 
 
+DB_VERSION = "cpcd-gse70138-v1.0"
+
+
 def l1000(up, dn, agg):
     payload = {"data": {"upGenes": up[:150], "dnGenes": dn[:150]},
-               "config": {"aggravate": agg, "searchMethod": "geneSet", "share": False, "combination": False, "db-version": "latest"}}
+               "config": {"aggravate": agg, "searchMethod": "geneSet", "share": False, "combination": False, "db-version": DB_VERSION}}
     for i in range(3):
         st, res = post_json("https://maayanlab.cloud/L1000CDS2/query", payload)
         if st == 200 and isinstance(res, dict):
@@ -90,7 +93,7 @@ def l1000(up, dn, agg):
 
 
 # Load tf_signatures
-tf_sig = pd.read_csv("tf_signatures.csv")
+tf_sig = pd.read_csv("results/tables/tf_signatures.csv")
 
 # Load connectivity scores to get tf26
 conn = pd.read_csv('results/tables/connectivity_scores.csv')
@@ -148,8 +151,15 @@ def module_genes(tf_list, direction='up', min_tfs=2):
         sub = sub[sub['log2fc'] > 0]
     else:
         sub = sub[sub['log2fc'] < 0]
-    c = sub.groupby('gene_names')['TF'].nunique()
-    return c[c >= min_tfs].index.tolist()
+    ranked = sub.groupby('gene_names').agg(
+        support=('TF', 'nunique'),
+        mean_abs_log2fc=('log2fc', lambda x: x.abs().mean()),
+    ).reset_index()
+    ranked = ranked[ranked['support'] >= min_tfs].sort_values(
+        ['support', 'mean_abs_log2fc', 'gene_names'],
+        ascending=[False, False, True],
+    )
+    return ranked['gene_names'].tolist()
 
 
 mod_gene_sets2 = {}

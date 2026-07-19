@@ -1,0 +1,7 @@
+{
+  "census_version": "2025-11-08",
+  "all_cells": 169564,
+  "primary_cells": 144472,
+  "non_primary_cells": 25092,
+  "normalization": "log1p(raw_count / whole-transcriptome raw_sum * 10000)"
+}

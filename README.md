@@ -39,12 +39,13 @@ This work reuses processed data released by the original Perturb-seq study:
   `region2gene.csv` (perturbed genomic region → target gene/TF map) and
   `chd_gene_evidence.csv` (CHD gene de novo–variant / curated evidence).
 - **External validation** (`scripts/08_external_validation.py`) queries the
-  CZ CELLxGENE Discover Census (prenatal human heart) via the
-  `cellxgene-census` API; the fetched AnnData subset
-  (`prenatal_heart_moduleTFs.h5ad`) is not redistributed here.
+  CZ CELLxGENE Census 2025-11-08 release directly, uses whole-transcriptome
+  library sizes for CP10K normalization, and reports both all-cell and
+  primary-data-only sensitivity results.
 - **Connectivity mapping** uses the L1000CDS2 web API
-  (`https://maayanlab.cloud/L1000CDS2`); `results/tables/lincs_results.json`
-  is the cached query result consumed by `scripts/06_connectivity_scores.py`.
+  (`https://maayanlab.cloud/L1000CDS2`) with the fixed
+  `cpcd-gse70138-v1.0` database. Script 06 can refresh and cache the per-TF
+  responses; script 07 aggregates the committed connectivity table directly.
 
 ## Environment
 
@@ -82,7 +83,7 @@ figures are already included so the repository is browsable without rerunning.
 | Module | Label | Members |
 |---|---|---|
 | **M1** | Cardiac-fate core | CHD7, TBX20, SMAD4, NKX2-5, HAND2, ISL1, KDM5B, TBX5, MEF2A, MEF2C |
-| **M2** | Coactivator / signaling-patterning | EP300, CREBBP, CITED2, FOXH1, GATA6, PITX2, MEIS1, LZTR1, LZTS1, MYRF, ZNF425, SMAD2 |
+| **M2** | Coactivator / signaling-patterning | EP300, CREBBP, CITED2, FOXH1, GATA6, PITX2, MEIS1, LZTR1, LZTS1, MYRF, ZNF425, SMAD2, SMAD6 |
 | **M3** | Mesendoderm / TGF-β (provisional) | GATA4, SMAD3, EOMES |
 
 ## Citation

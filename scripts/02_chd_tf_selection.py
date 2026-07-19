@@ -13,14 +13,14 @@ import pandas as pd
 import json
 
 # Load dependencies
-chd_genes = pd.read_csv('results/tables/chd_gene_evidence.csv').set_index('symbol')
+chd_genes = pd.read_csv('data/chd_gene_evidence.csv').set_index('symbol')
 reg2gene = pd.read_csv('data/region2gene.csv')
 
 # Load sig_updown from the tf_signatures data
 # Reconstruct sig_updown from tf_signatures built earlier in the trace
 import numpy as np
 
-fd = pd.read_csv("Figure5_filtered_df.csv",
+fd = pd.read_csv("data/Figure5_filtered_df.csv",
    usecols=['region','gene_names','fc','pval-empirical','log(pval)-hypergeom','cpm_perturb','cpm_bg','Significance_score'])
 fd['log2fc'] = np.log2(fd['fc'].clip(lower=1e-6))
 

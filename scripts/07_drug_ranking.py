@@ -11,14 +11,21 @@ Run from the repository root.
 
 import pandas as pd
 import numpy as np
-import json
-
-res = pd.DataFrame(json.load(open('results/tables/lincs_results.json')))
+res = pd.read_csv('results/tables/connectivity_scores.csv')
 res['compound'] = res['compound'].replace('-666', np.nan)
-res['conn_strength'] = (1 - res['score']).clip(lower=0)
-res['signed_conn'] = np.where(res['mode'] == 'reverse', -res['conn_strength'], res['conn_strength'])
+if 'conn_strength' not in res:
+    res['conn_strength'] = (1 - res['score']).clip(lower=0)
+if 'signed_conn' not in res:
+    res['signed_conn'] = np.where(res['mode'] == 'reverse', -res['conn_strength'], res['conn_strength'])
 
-agg = pd.read_csv('results/tables/connectivity_aggregated.csv')
+agg = res.dropna(subset=['compound']).groupby(['TF', 'mode', 'compound'], as_index=False).agg(
+    n_sig=('score', 'size'),
+    best_score=('score', 'min'),
+    mean_strength=('conn_strength', 'mean'),
+    pubchem_id=('pubchem_id', 'first'),
+)
+agg['consensus'] = agg['mean_strength'] * np.log1p(agg['n_sig'])
+agg.to_csv('results/tables/connectivity_aggregated.csv', index=False)
 
 rev = agg[agg['mode'] == 'reverse'].copy()
 comp_rank = rev.groupby('compound').agg(
@@ -72,9 +79,22 @@ target_genes = {
     'JAK/STAT inhibitor': ['JAK2', 'STAT3'],
 }
 
-# We need tf_sig to compute xref; rebuild from lincs_results data or skip
-# tf_sig is not available from artifacts, so build xref as empty
-xref = pd.DataFrame(columns=['compound', 'MoA', 'TF', 'target_gene', 'target_log2fc'])
+tf_sig = pd.read_csv('results/tables/tf_signatures.csv')
+xref_rows = []
+for row in rev.itertuples(index=False):
+    compound_moa = moa_class(row.compound)
+    for target_gene in target_genes.get(compound_moa, []):
+        match = tf_sig[(tf_sig['TF'] == row.TF) & (tf_sig['gene_names'] == target_gene)]
+        if not match.empty:
+            xref_rows.append({
+                'compound': row.compound,
+                'MoA': compound_moa,
+                'TF': row.TF,
+                'target_gene': target_gene,
+                'target_log2fc': float(match.iloc[0]['log2fc']),
+            })
+xref = pd.DataFrame(xref_rows, columns=['compound', 'MoA', 'TF', 'target_gene', 'target_log2fc']).drop_duplicates()
+xref.to_csv('results/tables/compound_target_downstream_xref.csv', index=False)
 
 comp_rank['has_direct_target_link'] = comp_rank['compound'].isin(set(xref['compound']))
 
@@ -85,6 +105,7 @@ mim_rank['rank_score'] = mim_rank['n_TF'] * mim_rank['mean_consensus'] * np.log1
 mim_rank = mim_rank.sort_values('rank_score', ascending=False)
 mim_rank['MoA'] = mim_rank['compound'].map(moa_class)
 mim_rank['candidate_class'] = 'state-mimicker (flag: reproduces CHD-TF-loss transcriptional state)'
+mim_rank.to_csv('results/tables/mimic_candidates.csv', index=False)
 
 rev_comps = set(comp_rank[comp_rank['n_TF'] >= 2]['compound'])
 mim_comps = set(mim_rank[mim_rank['n_TF'] >= 2]['compound'])

@@ -71,15 +71,10 @@ tf_sig = pd.read_csv('results/tables/tf_signatures.csv')
 # Build TF x gene signed matrix
 mat = tf_sig.pivot_table(index='TF', columns='gene_names', values='log2fc', aggfunc='first')
 
-# connectivity scores used tf26 - the 26 TFs analyzable by connectivity
-# We need to reconstruct tfs from mat26 using the same TFs
-# From the trace, tf26 came from conn['TF'].unique() but we reconstruct from mat
-# The module analysis used mat26 which had the 26 TFs; we use all TFs in mat that have enough overlap
-# Actually from the trace: tf26=sorted(conn['TF'].unique()) and mat26=mat.loc[[t for t in tf26 if t in mat.index]]
-# Since we don't have connectivity_scores.csv as dependency, we use all TFs in tf_sig
-# that appear in the module clustering. The module clustering used mat26 with 26 TFs.
-# We'll replicate by using all TFs in tf_sig (same set used throughout).
-mat26 = mat
+# Use exactly the same 26 analyzable TFs as the final module table.
+module_assignments = pd.read_csv('results/tables/tf_modules.csv')
+tf26 = sorted(module_assignments['TF'].tolist())
+mat26 = mat.loc[tf26]
 
 tfs = mat26.index.tolist()
 n = len(tfs)
@@ -154,8 +149,9 @@ for b in range(B):
             if lb[i] == lb[j]: co[i, j] += 1
 consensus_mat = co / cnt
 
-# stability per TF = mean co-assignment with own final-module members
-final_lab = mod_df.set_index('TF').loc[tfs, 'module'].values
+# Stability per TF = mean co-assignment with members of the final k=4 +
+# SMAD2-singleton-merge solution written by script 03.
+final_lab = module_assignments.set_index('TF').loc[tfs, 'module'].values
 stab = []
 for i, t in enumerate(tfs):
     same = [j for j in range(n) if final_lab[j] == final_lab[i] and j != i]

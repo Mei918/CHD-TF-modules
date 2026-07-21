@@ -86,12 +86,7 @@ figures are already included so the repository is browsable without rerunning.
 | **M2** | Coactivator / signaling-patterning | EP300, CREBBP, CITED2, FOXH1, GATA6, PITX2, MEIS1, LZTR1, LZTS1, MYRF, ZNF425, SMAD2, SMAD6 |
 | **M3** | Mesendoderm / TGF-β (provisional) | GATA4, SMAD3, EOMES |
 
-## Citation
 
-If you use this code, please cite the manuscript and the original Perturb-seq
-data source (Hon & Munshi labs, UTSW; bioRxiv 2025.12.15.694070). Reference
-metadata (PMIDs/DOIs) in the manuscript were retrieved from PubMed
-(National Library of Medicine).
 
 ## License
 

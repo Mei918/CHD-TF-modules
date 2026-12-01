@@ -1,0 +1,61 @@
+module,stage,TF,mean_log2fc
+M1,Pluripotency,ISL1,-0.3429
+M1,Pluripotency,KDM5B,0.6874
+M1,Pluripotency,MEF2A,0.3321
+M1,Pluripotency,TBX20,1.1477
+M1,Primitive streak / Mesendoderm,ISL1,-1.431
+M1,Primitive streak / Mesendoderm,NKX2-5,1.7061
+M1,Primitive streak / Mesendoderm,SMAD4,0.7542
+M1,Primitive streak / Mesendoderm,TBX20,1.5765
+M1,Cardiac mesoderm,CHD7,0.0913
+M1,Cardiac mesoderm,ISL1,-0.6352
+M1,Cardiac mesoderm,MEF2A,0.3217
+M1,Cardiac mesoderm,NKX2-5,0.5
+M1,Cardiac mesoderm,SMAD4,0.6897
+M1,Cardiac mesoderm,TBX20,1.2186
+M1,Cardiac mesoderm,TBX5,0.4892
+M1,Cardiac progenitor,CHD7,-0.4045
+M1,Cardiac progenitor,HAND2,-1.7252
+M1,Cardiac progenitor,ISL1,-0.7234
+M1,Cardiac progenitor,MEF2C,-2.6307
+M1,Cardiac progenitor,NKX2-5,-0.274
+M1,Cardiac progenitor,SMAD4,0.3343
+M1,Cardiac progenitor,TBX20,-0.5423
+M1,Cardiac progenitor,TBX5,-0.3029
+M1,Cardiomyocyte (structural/functional),ISL1,-1.0142
+M1,Cardiomyocyte (structural/functional),MEF2A,-0.7936
+M1,Cardiomyocyte (structural/functional),MEF2C,-0.2262
+M1,Cardiomyocyte (structural/functional),NKX2-5,-0.8943
+M1,Cardiomyocyte (structural/functional),TBX20,-1.3427
+M1,Cardiomyocyte (structural/functional),TBX5,-1.1219
+M2,Pluripotency,EP300,0.598
+M2,Pluripotency,MYRF,0.5301
+M2,Cardiac mesoderm,CITED2,0.3222
+M2,Cardiac mesoderm,EP300,-0.1722
+M2,Cardiac mesoderm,LZTR1,0.5363
+M2,Cardiac mesoderm,MEIS1,0.6008
+M2,Cardiac mesoderm,MYRF,0.3378
+M2,Cardiac mesoderm,SMAD6,-0.1403
+M2,Cardiac progenitor,CITED2,0.2923
+M2,Cardiac progenitor,EP300,-0.3206
+M2,Cardiac progenitor,LZTR1,0.4045
+M2,Cardiac progenitor,MEIS1,0.3894
+M2,Cardiac progenitor,SMAD6,-0.7474
+M2,Cardiomyocyte (structural/functional),CITED2,0.4195
+M2,Cardiomyocyte (structural/functional),CREBBP,0.0126
+M2,Cardiomyocyte (structural/functional),EP300,0.4798
+M2,Cardiomyocyte (structural/functional),FOXH1,0.7804
+M2,Cardiomyocyte (structural/functional),GATA6,-0.373
+M2,Cardiomyocyte (structural/functional),LZTR1,0.3502
+M2,Cardiomyocyte (structural/functional),LZTS1,0.3396
+M2,Cardiomyocyte (structural/functional),MEIS1,0.2943
+M2,Cardiomyocyte (structural/functional),MYRF,0.3229
+M2,Cardiomyocyte (structural/functional),PITX2,0.4272
+M2,Cardiomyocyte (structural/functional),ZNF425,0.547
+M3,Pluripotency,GATA4,-0.7631
+M3,Primitive streak / Mesendoderm,EOMES,1.2586
+M3,Primitive streak / Mesendoderm,GATA4,0.9063
+M3,Cardiac mesoderm,GATA4,0.453
+M3,Cardiac progenitor,GATA4,-0.1005
+M3,Cardiomyocyte (structural/functional),EOMES,-0.4755
+M3,Cardiomyocyte (structural/functional),GATA4,-0.606

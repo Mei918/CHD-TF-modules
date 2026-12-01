@@ -1,16 +1,16 @@
-module,stage,mean_log2fc,n_markers_hit
-M1: Cardiac-fate core,Pluripotency,0.4737887072826079,3
-M1: Cardiac-fate core,Primitive streak / Mesendoderm,1.0663968253140064,4
-M1: Cardiac-fate core,Cardiac mesoderm,0.498450879845737,5
-M1: Cardiac-fate core,Cardiac progenitor,-0.6202960080154255,6
-M1: Cardiac-fate core,Cardiomyocyte (structural/functional),-0.961204490938581,9
-M2: Coactivator / signaling-patterning,Pluripotency,0.564050830489568,1
-M2: Coactivator / signaling-patterning,Primitive streak / Mesendoderm,,0
-M2: Coactivator / signaling-patterning,Cardiac mesoderm,0.14650855946019783,3
-M2: Coactivator / signaling-patterning,Cardiac progenitor,-0.050377234285371525,3
-M2: Coactivator / signaling-patterning,Cardiomyocyte (structural/functional),0.40926075778047666,9
-M3: Mesendoderm / TGF-β,Pluripotency,-0.7631365061862,1
-M3: Mesendoderm / TGF-β,Primitive streak / Mesendoderm,1.0824644415308708,2
-M3: Mesendoderm / TGF-β,Cardiac mesoderm,0.45304639624128046,4
-M3: Mesendoderm / TGF-β,Cardiac progenitor,-0.10052502166506229,4
-M3: Mesendoderm / TGF-β,Cardiomyocyte (structural/functional),-0.5299131087017215,9
+module,stage,mean_log2fc,n_markers_hit,n_TFs_contributing,n_entries,markers_in_panel,genes,TFs
+M1: Cardiac-fate core,Pluripotency,0.4737887072826079,3,4,7,7,LIN28A;TDGF1;ZFP42,ISL1;KDM5B;MEF2A;TBX20
+M1: Cardiac-fate core,Primitive streak / Mesendoderm,1.0663968253140064,4,4,7,7,EOMES;FGF8;MIXL1;NODAL,ISL1;NKX2-5;SMAD4;TBX20
+M1: Cardiac-fate core,Cardiac mesoderm,0.498450879845737,5,7,15,7,FOXF1;HAND1;ISL1;KDR;PDGFRA,CHD7;ISL1;MEF2A;NKX2-5;SMAD4;TBX20;TBX5
+M1: Cardiac-fate core,Cardiac progenitor,-0.6202960080154255,6,8,16,7,HAND2;ISL1;MEF2C;NKX2-5;TBX20;TBX5,CHD7;HAND2;ISL1;MEF2C;NKX2-5;SMAD4;TBX20;TBX5
+M1: Cardiac-fate core,Cardiomyocyte (structural/functional),-0.961204490938581,9,6,30,10,ACTC1;MYH6;MYH7;MYL7;NPPA;PLN;RYR2;TNNI3;TNNT2,ISL1;MEF2A;MEF2C;NKX2-5;TBX20;TBX5
+M2: Coactivator / signaling-patterning,Pluripotency,0.564050830489568,1,2,2,7,TDGF1,EP300;MYRF
+M2: Coactivator / signaling-patterning,Primitive streak / Mesendoderm,,0,0,0,7,,
+M2: Coactivator / signaling-patterning,Cardiac mesoderm,0.14650855946019783,3,6,8,7,ISL1;KDR;MESP1,CITED2;EP300;LZTR1;MEIS1;MYRF;SMAD6
+M2: Coactivator / signaling-patterning,Cardiac progenitor,-0.050377234285371525,3,5,6,7,ISL1;MEF2C;NKX2-5,CITED2;EP300;LZTR1;MEIS1;SMAD6
+M2: Coactivator / signaling-patterning,Cardiomyocyte (structural/functional),0.40926075778047666,9,11,27,10,ACTC1;MYH6;MYH7;NPPA;PLN;RYR2;TNNI3;TNNT2;TTN,CITED2;CREBBP;EP300;FOXH1;GATA6;LZTR1;LZTS1;MEIS1;MYRF;PITX2;ZNF425
+M3: Mesendoderm / TGF-β,Pluripotency,-0.7631365061862,1,1,1,7,TDGF1,GATA4
+M3: Mesendoderm / TGF-β,Primitive streak / Mesendoderm,1.0824644415308708,2,2,2,7,FGF8;MIXL1,EOMES;GATA4
+M3: Mesendoderm / TGF-β,Cardiac mesoderm,0.45304639624128046,4,1,4,7,FOXF1;GATA4;HAND1;ISL1,GATA4
+M3: Mesendoderm / TGF-β,Cardiac progenitor,-0.10052502166506229,4,1,4,7,GATA4;HAND2;ISL1;TBX5,GATA4
+M3: Mesendoderm / TGF-β,Cardiomyocyte (structural/functional),-0.5299131087017215,9,2,12,10,ACTC1;MYH6;MYH7;MYL7;NPPA;PLN;TNNI3;TNNT2;TTN,EOMES;GATA4

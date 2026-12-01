@@ -1,0 +1,18 @@
+module,stage,TF_removed,n_remaining,mean_log2fc,t_statistic,p_raw
+M1,Cardiomyocyte (structural/functional),ISL1,5,-0.8757,-4.656,0.0096
+M1,Cardiomyocyte (structural/functional),MEF2A,5,-0.9199,-4.881,0.0082
+M1,Cardiomyocyte (structural/functional),MEF2C,5,-1.0333,-10.871,0.0004
+M1,Cardiomyocyte (structural/functional),NKX2-5,5,-0.8997,-4.73,0.0091
+M1,Cardiomyocyte (structural/functional),TBX20,5,-0.81,-5.19,0.0066
+M1,Cardiomyocyte (structural/functional),TBX5,5,-0.8542,-4.688,0.0094
+M2,Cardiomyocyte (structural/functional),CITED2,10,0.3181,3.222,0.0105
+M2,Cardiomyocyte (structural/functional),CREBBP,10,0.3588,3.86,0.0038
+M2,Cardiomyocyte (structural/functional),EP300,10,0.3121,3.191,0.011
+M2,Cardiomyocyte (structural/functional),FOXH1,10,0.282,3.291,0.0094
+M2,Cardiomyocyte (structural/functional),GATA6,10,0.3974,6.399,0.0001
+M2,Cardiomyocyte (structural/functional),LZTR1,10,0.325,3.276,0.0096
+M2,Cardiomyocyte (structural/functional),LZTS1,10,0.3261,3.286,0.0094
+M2,Cardiomyocyte (structural/functional),MEIS1,10,0.3306,3.333,0.0088
+M2,Cardiomyocyte (structural/functional),MYRF,10,0.3278,3.302,0.0092
+M2,Cardiomyocyte (structural/functional),PITX2,10,0.3173,3.217,0.0105
+M2,Cardiomyocyte (structural/functional),ZNF425,10,0.3054,3.173,0.0113

@@ -1,0 +1,27 @@
+removed_TF,removed_module,ARI,ARI_excl_SMAD2,n_reassigned,n_reassigned_excl_SMAD2,reassigned,M1_intact,M2_intact,M3_intact,M1_members_retained,n_absorbed_into_M1,M2_intact_excl_SMAD2,M3_intact_x,note
+CHD7,M1,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+CITED2,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+CREBBP,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+EOMES,M3,0.8484,1.0,1,0,SMAD2:M2->M1,False,False,True,True,0,True,True,only the unassigned SMAD2 moves
+EP300,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+FOXH1,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+GATA4,M3,0.8393,0.8322,2,2,EOMES:M3->M1;SMAD3:M3->M2,False,False,False,True,1,False,False,module membership changes
+GATA6,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+HAND2,M1,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+ISL1,M1,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+KDM5B,M1,0.7787,0.7661,3,3,EOMES:M3->M1;GATA4:M3->M1;SMAD3:M3->M2,False,False,False,True,2,False,False,module membership changes
+LZTR1,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+LZTS1,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+MEF2A,M1,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+MEF2C,M1,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+MEIS1,M2,0.6746,0.8141,3,2,EOMES:M3->M1;GATA6:M2->M3;SMAD2:M2->M1,False,False,False,True,1,False,False,module membership changes
+MYRF,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+NKX2-5,M1,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+PITX2,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+SMAD2,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+SMAD3,M3,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+SMAD4,M1,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+SMAD6,M2,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+TBX20,M1,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+TBX5,M1,1.0,1.0,0,0,none,True,True,True,True,0,True,True,partition identical
+ZNF425,M2,0.8512,1.0,1,0,SMAD2:M2->M1,False,False,True,True,0,True,True,only the unassigned SMAD2 moves

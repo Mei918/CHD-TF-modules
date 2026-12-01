@@ -10,7 +10,7 @@ TBX5,M1: Cardiac-fate core
 MEF2A,M1: Cardiac-fate core
 MEF2C,M1: Cardiac-fate core
 SMAD6,M2: Coactivator / signaling-patterning
-SMAD2,M2: Coactivator / signaling-patterning
+SMAD2,Unassigned (tie-break placement in M2 retained only for reproduction; see Methods 2.4)
 PITX2,M2: Coactivator / signaling-patterning
 MYRF,M2: Coactivator / signaling-patterning
 MEIS1,M2: Coactivator / signaling-patterning

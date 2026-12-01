@@ -1,0 +1,9 @@
+min_shared_genes,metric,pairs_set_to_zero,pct_zeroed,ARI_vs_published,n_TFs_changing,TFs_changing,M1_intact
+10,pearson,63,19.4,0.901,1,SMAD2,True
+10,spearman,63,19.4,0.608,4,EOMES;GATA4;SMAD3;SMAD4,False
+15,pearson,94,28.9,1.0,0,none,True
+15,spearman,94,28.9,0.831,2,EOMES;GATA6,True
+20,pearson,108,33.2,0.688,3,EOMES;GATA6;SMAD2,True
+20,spearman,108,33.2,0.688,3,EOMES;GATA6;SMAD2,True
+30,pearson,141,43.4,0.64,4,EOMES;GATA4;SMAD2;SMAD3,True
+30,spearman,141,43.4,0.64,4,EOMES;GATA4;GATA6;SMAD3,True

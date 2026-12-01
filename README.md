@@ -1,8 +1,7 @@
 # Functional Modules of Congenital Heart Disease Transcription Factors
 
-Analysis code for the study *"Functional Modules of Congenital Heart Disease
-Transcription Factors Define Developmental Programs and Pharmacological
-Vulnerabilities."*
+Analysis code for the study *"A Reproducible Cardiac-Fate Transcription-Factor Module Links Congenital
+Heart Disease Genes to Developmental Programs and Reversal Compounds."*
 
 This repository reproduces a Perturb-seq–driven analysis that (1) builds signed
 transcriptional signatures for CHD-relevant transcription factors (TFs) from a
@@ -16,10 +15,38 @@ hypothesis-generating pharmacological probes.
 > **Note on scope.** The drug-connectivity results are computational
 > hypotheses, not therapeutic recommendations. See the manuscript Limitations.
 
+## Robustness analyses (scripts 11–12)
+
+Two analyses test how far the module partition can be trusted. They are
+independent of each other and both are reproducible from the tables already in
+`results/tables/`.
+
+| Script | Question | Outputs |
+|---|---|---|
+| `11_leave_one_out_stability.py` | Does the partition survive removal of any single TF? | `leave_one_out_stability.csv`, `per_tf_reassignment_frequency.csv`, `fig10_leave_one_out.png` |
+| `12_cross_dataset_preservation.py` | Do the modules stay coherent in perturbation data from other platforms and cell contexts? | `independent_signature_inventory.csv`, `cross_dataset_preservation.csv`, `fig11_cross_dataset_preservation.png` |
+
+Removing each of the 26 analyzable TFs in turn and rebuilding the partition
+under the identical procedure reproduced the published modules exactly in 21 of
+26 runs (23 of 26 when the tie-broken SMAD2 is excluded from the comparison);
+the lowest adjusted Rand index was 0.67, on removal of MEIS1. No member of M1
+changed module in any run.
+
+In the LINCS L1000 CRISPR-knockout consensus signatures (12 of 26 TFs) the
+partition persisted overall (within minus between signed overlap 0.107,
+permutation P = 0.020; independent clustering ARI 0.39) but only M2 reached
+significance module by module (Holm-adjusted P = 0.035). In PerturbAtlas
+(13 TFs) no module was preserved. Both compendia profile non-cardiac cells, so
+this tests coherence across platform and cellular context, not the correctness
+of the module boundaries.
+
+`12_cross_dataset_preservation.py` downloads its two compendia from the Enrichr
+gene-set-library service at run time and therefore needs network access.
+
 ## Repository layout
 
 ```
-scripts/     ordered analysis steps (01–09) + figure scripts (fig01–fig09, figS1)
+scripts/     ordered analysis steps (01–12) + figure scripts (fig01–fig11, figS1)
 data/        input tables (derived inputs included; large raw inputs fetched — see below)
 results/
   tables/    output CSVs produced by the analysis scripts
@@ -91,3 +118,29 @@ figures are already included so the repository is browsable without rerunning.
 ## License
 
 Code is released under the MIT License (see `LICENSE`).
+
+
+## Added in the methodological-review rounds (November 2026)
+
+| Script | Writes | Supplementary table |
+|---|---|---|
+| `scripts/13_threshold_metric_sensitivity.py` | `results/tables/threshold_metric_sensitivity.csv` | S27 |
+| `scripts/14_stage_tf_level_uncertainty.py` | `stage_tf_level_uncertainty.csv`, `per_tf_stage_effects.csv`, `stage_leave_one_tf_out.csv` | S28, S28b, S28c |
+| `scripts/15_compound_harmonization.py` | `results/tables/harmonized_compound_ranking.csv` | S29 |
+
+Run order (from the repository root, after the inputs in `results/tables/` are present):
+
+    python scripts/13_threshold_metric_sensitivity.py
+    python scripts/14_stage_tf_level_uncertainty.py
+    python scripts/15_compound_harmonization.py
+
+Inputs required: `tf_signatures.csv`, `tf_modules.csv`, `module_stage_impact.csv`,
+`drug_candidates_ranked.csv`, `mimic_candidates.csv` — all shipped in `results/tables/`.
+
+Each of the three scripts was run from a clean directory containing only those inputs,
+and the regenerated tables match the shipped supplementary files column for column.
+
+Environment: Python 3.11; numpy, pandas, scipy, scikit-learn, matplotlib.
+Note on `tf_modules.csv`: SMAD2 is labelled unassigned, with its deterministic tie-break
+placement recorded in the same field; `13_threshold_metric_sensitivity.py` parses that
+field so the adjusted Rand index is measured against the published computational partition.

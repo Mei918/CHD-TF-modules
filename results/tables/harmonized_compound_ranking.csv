@@ -1,0 +1,395 @@
+harmonized_rank,compound,merged_names,n_names_merged,MoA,n_TF_reversal,n_TF_mimic,total_signatures,mean_consensus,best_connectivity_score,final_ranking_score,bidirectional_ge1TF,bidirectional_ge2TF,bidirectional_ge3TF,TFs_reversal,TFs_mimic
+1,trichostatin A,trichostatin A,1,HDAC inhibitor,20,16,64,1.1805,0.0296,98.5595,True,True,True,"CHD7,CREBBP,EOMES,EP300,FOXH1,GATA4,GATA6,HAND2,KDM5B,LZTR1,LZTS1,MEF2C,MYRF,NKX2-5,PITX2,SMAD4,SMAD6,TBX20,TBX5,ZNF425","CHD7,CITED2,CREBBP,EP300,GATA4,KDM5B,LZTS1,MEF2A,MEF2C,MEIS1,NKX2-5,PITX2,SMAD2,SMAD3,TBX5,ZNF425"
+2,vorinostat,vorinostat,1,HDAC inhibitor (approved: CTCL),15,17,50,1.2416,0.0287,73.2247,True,True,True,"EOMES,FOXH1,GATA6,HAND2,ISL1,KDM5B,LZTR1,LZTS1,MYRF,NKX2-5,PITX2,SMAD6,TBX20,TBX5,ZNF425","CHD7,CITED2,CREBBP,EP300,GATA4,KDM5B,LZTS1,MEF2A,MEF2C,MEIS1,MYRF,PITX2,SMAD2,SMAD3,SMAD4,SMAD6,TBX5"
+3,geldanamycin,geldanamycin,1,HSP90 inhibitor,17,9,44,1.0355,0.0326,67.0078,True,True,True,"CITED2,CREBBP,EOMES,GATA6,KDM5B,LZTR1,MEF2A,MEF2C,MEIS1,MYRF,PITX2,SMAD2,SMAD3,SMAD4,TBX20,TBX5,ZNF425","CITED2,EP300,HAND2,ISL1,MYRF,NKX2-5,PITX2,SMAD4,TBX5"
+4,PD-0325901,PD-0325901,1,MEK1/2 inhibitor,9,10,31,1.2285,0.0296,38.3185,True,True,True,"EP300,GATA4,ISL1,LZTR1,LZTS1,MEIS1,NKX2-5,SMAD3,TBX20","CHD7,FOXH1,GATA6,HAND2,LZTS1,MEF2C,PITX2,TBX20,TBX5,ZNF425"
+5,radicicol,radicicol,1,HSP90 inhibitor,10,2,20,0.9303,0.0428,28.3244,True,True,False,"CHD7,CREBBP,EOMES,GATA4,GATA6,LZTR1,LZTS1,MEF2A,MEF2C,MEIS1","MYRF,PITX2"
+6,CGP-60474,CGP-60474,1,CDK inhibitor,8,12,19,1.0424,0.0296,24.9814,True,True,True,"CITED2,EP300,HAND2,MEF2C,MEIS1,NKX2-5,PITX2,SMAD4","CHD7,CREBBP,EOMES,FOXH1,GATA4,LZTR1,MEF2C,NKX2-5,SMAD4,SMAD6,TBX5,ZNF425"
+7,NVP-AUY922,NVP-AUY922,1,HSP90 inhibitor,6,2,19,1.2581,0.0296,22.6143,True,True,False,"EOMES,MEF2A,MEIS1,NKX2-5,TBX20,ZNF425","HAND2,MYRF"
+8,AS-605240,AS-605240;AS605240,2,PI3K-gamma inhibitor,10,2,15,0.7997,0.0345,22.173,True,True,False,"CREBBP,GATA4,ISL1,LZTR1,MEF2C,MEIS1,NKX2-5,PITX2,SMAD4,TBX20","EP300,GATA6"
+9,BI-2536,BI 2536;BI-2536,2,PLK1 inhibitor,8,8,16,0.872,0.0335,19.7655,True,True,True,"CHD7,FOXH1,GATA4,ISL1,KDM5B,MEF2A,TBX20,TBX5","CITED2,EP300,GATA6,HAND2,MEIS1,PITX2,SMAD3,SMAD6"
+10,trametinib,trametinib,1,MEK1/2 inhibitor (approved),7,4,11,0.8781,0.0345,15.2732,True,True,True,"CREBBP,GATA4,MEF2C,MEIS1,NKX2-5,SMAD3,SMAD4","HAND2,PITX2,TBX5,ZNF425"
+11,CYT997,CYT997,1,tubulin/VDA,7,2,9,0.7674,0.0287,12.3687,True,True,False,"CREBBP,ISL1,MYRF,SMAD4,TBX20,TBX5,ZNF425","CREBBP,GATA6"
+12,curcubitacin I,curcubitacin I,1,JAK/STAT inhibitor,7,3,9,0.7637,0.0287,12.309,True,True,True,"CHD7,GATA6,HAND2,ISL1,LZTS1,MYRF,ZNF425","LZTS1,MEIS1,SMAD2"
+13,KM 00927,KM 00927,1,kinase inhibitor,8,4,8,0.6452,0.0452,11.3413,True,True,True,"CHD7,EOMES,EP300,HAND2,KDM5B,SMAD6,TBX20,TBX5","CREBBP,EP300,MEF2C,SMAD3"
+14,piperlongumine (HPLC),piperlongumine (HPLC),1,ROS inducer/NF-kB,7,6,8,0.7142,0.0287,10.9851,True,True,True,"CITED2,FOXH1,GATA4,GATA6,ISL1,LZTS1,MYRF","EP300,KDM5B,MEF2C,NKX2-5,SMAD2,SMAD6"
+15,DIGOXIN,DIGOXIN;Digoxin;digoxin,3,other/unannotated,4,3,8,1.2332,0.1053,10.8381,True,True,True,"CITED2,GATA6,PITX2,SMAD2","EOMES,FOXH1,NKX2-5"
+16,I-BET151,I-BET151,1,BET bromodomain inhibitor,7,4,8,0.7001,0.0296,10.7683,True,True,True,"CHD7,EOMES,GATA6,HAND2,NKX2-5,TBX20,TBX5","CITED2,EP300,PITX2,SMAD3"
+17,pracinostat,pracinostat,1,HDAC inhibitor,5,2,9,0.9063,0.0326,10.4344,True,True,False,"HAND2,KDM5B,MEF2A,TBX20,TBX5","EP300,SMAD3"
+18,withaferin-a,withaferin-a,1,HSP90/NF-kB modulator,6,3,8,0.7845,0.0326,10.343,True,True,True,"GATA6,LZTS1,MEF2A,MEF2C,PITX2,TBX20","MEIS1,PITX2,SMAD6"
+19,mitoxantrone,mitoxantrone,1,topoisomerase II inhibitor,6,8,8,0.7774,0.0455,10.2494,True,True,True,"KDM5B,MEF2A,MEIS1,PITX2,SMAD2,SMAD4","FOXH1,GATA4,KDM5B,MEF2C,SMAD3,SMAD4,SMAD6,ZNF425"
+20,selumetinib,selumetinib,1,MEK1/2 inhibitor (approved: NF1),6,4,8,0.7585,0.0326,10.0002,True,True,True,"HAND2,LZTR1,MEF2C,NKX2-5,PITX2,TBX20","CHD7,EP300,FOXH1,GATA6"
+21,GF 109203X,GF 109203X;GF-109203X,2,other/unannotated,7,3,7,0.6516,0.0503,9.4854,True,True,True,"EP300,FOXH1,ISL1,KDM5B,MEF2C,SMAD2,SMAD4","CREBBP,SMAD3,SMAD6"
+22,XMD16-144,XMD16-144,1,kinase inhibitor,5,1,8,0.856,0.0372,9.4039,True,False,False,"CHD7,EOMES,GATA6,MEF2A,TBX20",SMAD3
+23,afatinib,afatinib,1,EGFR/HER2 inhibitor (approved),5,4,8,0.8511,0.0483,9.3507,True,True,True,"GATA6,HAND2,LZTR1,MEF2A,MEIS1","FOXH1,MYRF,PITX2,TBX20"
+24,wortmannin,wortmannin,1,PI3K inhibitor,6,7,7,0.7299,0.0287,9.1069,True,True,True,"CREBBP,ISL1,LZTS1,MEIS1,NKX2-5,TBX20","GATA6,HAND2,MEF2C,MEIS1,NKX2-5,SMAD6,TBX20"
+25,89671,89671,1,tool compound,6,1,7,0.7207,0.0326,8.9925,True,False,False,"CHD7,EOMES,MEF2A,MYRF,SMAD4,TBX20",PITX2
+26,S1030,S1030,1,kinase inhibitor tool,6,5,7,0.7176,0.0476,8.9538,True,True,True,"FOXH1,GATA6,MYRF,PITX2,SMAD4,TBX5","CHD7,GATA4,MEF2A,MEIS1,SMAD3"
+27,COT-10b,COT-10b,1,kinase inhibitor,5,3,7,0.8117,0.0428,8.4394,True,True,True,"EP300,FOXH1,KDM5B,MEF2C,MYRF","EOMES,EP300,LZTS1"
+28,AZD-8330,AZD-8330,1,other/unannotated,5,3,7,0.8098,0.0296,8.4199,True,True,True,"CREBBP,LZTR1,NKX2-5,SMAD3,SMAD4","FOXH1,HAND2,PITX2"
+29,230752,230752,1,other/unannotated,5,0,7,0.8038,0.0464,8.3578,False,False,False,"CITED2,GATA6,HAND2,MEIS1,SMAD4",
+30,480743.cdx,480743.cdx,1,other/unannotated,5,7,7,0.7969,0.0287,8.2858,True,True,True,"EP300,ISL1,LZTR1,MEF2C,PITX2","CHD7,EOMES,GATA6,HAND2,KDM5B,MEF2A,TBX20"
+31,Arachidonyl trifluoro-methyl ketone,Arachidonyl trifluoro-methyl ketone,1,other/unannotated,5,3,7,0.7891,0.0287,8.2041,True,True,True,"EP300,ISL1,LZTS1,MYRF,ZNF425","NKX2-5,SMAD2,SMAD6"
+32,Emetine Dihydrochloride Hydrate (74),Emetine Dihydrochloride Hydrate (74),1,other/unannotated,6,3,6,0.6556,0.0335,7.654,True,True,True,"CHD7,GATA6,ISL1,LZTR1,MEF2C,SMAD4","GATA4,LZTS1,SMAD2"
+33,LY-2183240,LY-2183240,1,other/unannotated,6,0,6,0.6388,0.0429,7.4582,False,False,False,"GATA4,HAND2,SMAD2,SMAD3,SMAD4,TBX5",
+34,alvocidib,alvocidib,1,other/unannotated,5,6,6,0.7348,0.0345,7.1488,True,True,True,"CITED2,EP300,MEF2A,NKX2-5,PITX2","CHD7,EOMES,LZTS1,SMAD4,TBX20,ZNF425"
+35,Chemistry 2804,Chemistry 2804,1,other/unannotated,5,4,6,0.7344,0.0374,7.1458,True,True,True,"EP300,GATA6,MEF2C,MYRF,SMAD6","LZTR1,SMAD2,SMAD4,TBX5"
+36,GSK-1059615,GSK-1059615,1,other/unannotated,5,0,6,0.7318,0.0335,7.1203,False,False,False,"CITED2,CREBBP,ISL1,KDM5B,LZTS1",
+37,ON-01910,ON-01910,1,other/unannotated,5,1,6,0.7305,0.0372,7.1078,True,False,False,"CHD7,KDM5B,NKX2-5,TBX20,TBX5",SMAD3
+38,TG101348,TG-101348;TG101348,2,other/unannotated,5,5,6,0.73,0.0789,7.1024,True,True,True,"EOMES,GATA4,HAND2,ISL1,ZNF425","CITED2,EP300,MYRF,SMAD2,SMAD3"
+39,CT-200783,CT-200783,1,other/unannotated,5,3,6,0.7273,0.0464,7.0767,True,True,True,"CITED2,EP300,GATA6,SMAD3,ZNF425","NKX2-5,SMAD2,TBX20"
+40,XMD-892,XMD-892,1,other/unannotated,5,1,6,0.7156,0.0296,6.9629,True,False,False,"CHD7,HAND2,KDM5B,NKX2-5,TBX5",SMAD3
+41,manumycin A,manumycin A,1,other/unannotated,5,7,5,0.6611,0.0374,5.9226,True,True,True,"EP300,FOXH1,LZTS1,MEF2C,SMAD6","CREBBP,GATA4,HAND2,MEF2A,SMAD2,SMAD6,TBX5"
+42,Parthenolide,Parthenolide,1,other/unannotated,5,4,5,0.6587,0.0335,5.9011,True,True,True,"CHD7,FOXH1,ISL1,MEF2A,MYRF","CREBBP,MEIS1,NKX2-5,SMAD2"
+43,AG14361,AG14361,1,other/unannotated,5,6,5,0.6568,0.0419,5.8842,True,True,True,"CHD7,EOMES,EP300,FOXH1,MYRF","GATA4,HAND2,MEF2A,SMAD4,SMAD6,TBX20"
+44,WZ-3105,WZ-3105,1,other/unannotated,3,6,6,1.0074,0.0452,5.8807,True,True,True,"CITED2,EP300,TBX5","EOMES,MEF2A,MEF2C,SMAD4,TBX20,ZNF425"
+45,dasatinib,dasatinib,1,other/unannotated,5,5,5,0.656,0.0372,5.8774,True,True,True,"GATA4,SMAD3,SMAD4,TBX20,TBX5","CHD7,GATA6,ISL1,KDM5B,TBX5"
+46,QL-XII-47,QL-XII-47,1,other/unannotated,5,2,5,0.656,0.0374,5.8765,True,True,False,"GATA4,GATA6,MEF2C,MYRF,ZNF425","SMAD2,SMAD3"
+47,Tyrphostin AG 1478,Tyrphostin AG 1478,1,other/unannotated,5,3,5,0.6511,0.0429,5.8328,True,True,True,"CHD7,EOMES,GATA4,MEF2A,SMAD4","LZTR1,MYRF,PITX2"
+48,IMD 0354,IMD 0354,1,other/unannotated,5,5,5,0.651,0.0476,5.8326,True,True,True,"CHD7,CREBBP,EOMES,FOXH1,SMAD3","EOMES,GATA6,ISL1,SMAD4,SMAD6"
+49,EI-215,EI-215,1,other/unannotated,5,2,5,0.6456,0.0571,5.7835,True,True,False,"CHD7,HAND2,KDM5B,SMAD6,TBX5","MYRF,SMAD3"
+50,A443654,A443654,1,other/unannotated,5,7,5,0.634,0.0511,5.6795,True,True,True,"CHD7,GATA6,MEF2A,SMAD2,TBX5","CREBBP,EP300,GATA6,LZTS1,MYRF,PITX2,ZNF425"
+51,MLN2238,MLN2238,1,other/unannotated,4,1,5,0.7581,0.0374,5.4331,True,False,False,"CITED2,FOXH1,MEF2C,SMAD6",SMAD2
+52,528116.cdx,528116.cdx,1,other/unannotated,4,11,5,0.7513,0.0397,5.3846,True,True,True,"CITED2,CREBBP,EP300,PITX2","CREBBP,EP300,GATA6,ISL1,KDM5B,LZTS1,MEF2A,NKX2-5,PITX2,SMAD3,TBX5"
+53,GSK-2126458,GSK-2126458,1,other/unannotated,4,7,5,0.7498,0.0326,5.3735,True,True,True,"CHD7,CREBBP,LZTR1,TBX20","FOXH1,GATA4,GATA6,MEF2C,SMAD3,TBX20,TBX5"
+54,JNK-9L,JNK-9L,1,other/unannotated,4,5,5,0.7442,0.0503,5.3339,True,True,True,"EOMES,EP300,PITX2,SMAD4","FOXH1,LZTR1,SMAD6,TBX5,ZNF425"
+55,celastrol,celastrol,1,other/unannotated,4,1,5,0.7421,0.0556,5.319,True,False,False,"CREBBP,GATA6,LZTR1,PITX2",CHD7
+56,Importazole,Importazole,1,other/unannotated,4,3,5,0.7416,0.0429,5.3153,True,True,True,"CHD7,GATA4,SMAD3,ZNF425","MEIS1,SMAD6,TBX20"
+57,BMS-387032,BMS-387032,1,other/unannotated,4,10,4,0.6599,0.0419,4.2481,True,True,True,"CITED2,MEF2A,SMAD4,TBX20","CHD7,EOMES,FOXH1,GATA6,KDM5B,LZTR1,SMAD6,TBX20,TBX5,ZNF425"
+58,SARMENTOGENIN,SARMENTOGENIN,1,other/unannotated,4,2,4,0.6585,0.0351,4.2395,True,True,False,"CITED2,LZTS1,SMAD6,ZNF425","EOMES,SMAD2"
+59,HDAC6 inhibitor ISOX,HDAC6 inhibitor ISOX,1,other/unannotated,4,2,4,0.6571,0.0296,4.23,True,True,False,"FOXH1,KDM5B,NKX2-5,TBX5","CITED2,LZTR1"
+60,linifanib,linifanib,1,other/unannotated,4,4,4,0.6555,0.0439,4.2198,True,True,True,"CREBBP,LZTS1,MYRF,TBX5","GATA4,LZTR1,MEF2C,SMAD3"
+61,WH-4-025,WH-4-025,1,other/unannotated,4,2,4,0.6543,0.0374,4.2121,True,True,False,"CREBBP,EOMES,MEF2A,MEF2C","HAND2,PITX2"
+62,HY-10518,HY-10518,1,other/unannotated,4,1,4,0.6528,0.0476,4.2026,True,False,False,"FOXH1,KDM5B,PITX2,ZNF425",SMAD3
+63,7910663,7910663,1,other/unannotated,4,1,4,0.6511,0.0439,4.1916,True,False,False,"GATA6,HAND2,LZTS1,MEIS1",FOXH1
+64,16-HYDROXYTRIPTOLIDE,16-HYDROXYTRIPTOLIDE,1,other/unannotated,3,5,4,0.7918,0.0397,3.823,True,True,True,"CITED2,LZTS1,MYRF","GATA6,MEF2A,SMAD2,TBX20,ZNF425"
+65,AZ-628,AZ-628,1,other/unannotated,3,3,4,0.7792,0.0335,3.7623,True,True,True,"GATA4,ISL1,SMAD3","GATA6,SMAD6,TBX5"
+66,Ro 28-1675 ?,Ro 28-1675 ?,1,other/unannotated,3,3,4,0.7742,0.0419,3.7378,True,True,True,"CHD7,MYRF,SMAD2","LZTS1,MEIS1,SMAD2"
+67,Brefeldin A,Brefeldin A,1,other/unannotated,2,2,4,1.0293,0.0439,3.3132,True,True,False,"EOMES,SMAD4","MYRF,SMAD2"
+68,Narciclasine,Narciclasine,1,other/unannotated,2,8,4,0.9761,0.0452,3.142,True,True,False,"EP300,PITX2","CITED2,EOMES,HAND2,LZTS1,MEF2A,MEIS1,NKX2-5,SMAD4"
+69,PF-431396,PF-431396,1,other/unannotated,3,4,3,0.6661,0.0345,2.7702,True,True,True,"EP300,MEF2C,NKX2-5","FOXH1,LZTS1,TBX5,ZNF425"
+70,WYE-125132,WYE-125132,1,other/unannotated,3,1,3,0.6648,0.0335,2.7648,True,False,False,"CITED2,ISL1,MEF2C",MEF2C
+71,SB590885,SB590885,1,other/unannotated,3,2,3,0.6644,0.0326,2.763,True,True,False,"NKX2-5,SMAD4,TBX20","FOXH1,PITX2"
+72,C8273,C8273,1,other/unannotated,3,1,3,0.6636,0.0296,2.7598,True,False,False,"KDM5B,MEF2C,NKX2-5",CITED2
+73,Y-39983,Y-39983,1,other/unannotated,3,0,3,0.6629,0.0372,2.7567,False,False,False,"MEF2A,MEF2C,TBX20",
+74,chaetocin,chaetocin,1,other/unannotated,3,4,3,0.6605,0.0335,2.7471,True,True,True,"ISL1,MEF2C,SMAD4","CITED2,MYRF,NKX2-5,PITX2"
+75,LOVASTATIN,LOVASTATIN;Lovastatin,2,other/unannotated,3,0,3,0.6603,0.0476,2.7461,False,False,False,"CREBBP,GATA4,NKX2-5",
+76,DAUNORUBICIN,DAUNORUBICIN,1,other/unannotated,3,1,3,0.6587,0.0476,2.7395,True,False,False,"CREBBP,FOXH1,SMAD4",MEF2C
+77,sunitinib,sunitinib,1,other/unannotated,3,1,3,0.6585,0.0335,2.7388,True,False,False,"HAND2,ISL1,NKX2-5",CREBBP
+78,torin-2,torin-2,1,other/unannotated,3,1,3,0.6577,0.0335,2.7354,True,False,False,"ISL1,MEF2A,ZNF425",HAND2
+79,pelitinib,pelitinib,1,other/unannotated,3,2,3,0.6574,0.0326,2.7339,True,True,False,"FOXH1,GATA6,TBX20","FOXH1,ISL1"
+80,KU 0060648 trihydrochloride,KU 0060648 trihydrochloride,1,other/unannotated,3,3,3,0.6559,0.0476,2.7277,True,True,True,"GATA4,LZTR1,ZNF425","CITED2,LZTR1,ZNF425"
+81,Cucurbitacin I,Cucurbitacin I,1,other/unannotated,3,0,3,0.6558,0.0419,2.7273,False,False,False,"CHD7,FOXH1,MYRF",
+82,phorbol-12-myristate-13-acetate (PMA),phorbol-12-myristate-13-acetate (PMA),1,other/unannotated,3,8,3,0.6558,0.0296,2.7272,True,True,True,"EP300,NKX2-5,SMAD3","EOMES,FOXH1,GATA4,HAND2,LZTR1,MEF2C,TBX20,TBX5"
+83,OUABAIN,OUABAIN,1,other/unannotated,3,1,3,0.6556,0.0419,2.7266,True,False,False,"FOXH1,MYRF,SMAD6",ISL1
+84,BJM-ctd2-9,BJM-ctd2-9,1,other/unannotated,3,5,3,0.6553,0.0419,2.7252,True,True,True,"KDM5B,MYRF,ZNF425","ISL1,MEF2A,SMAD2,SMAD4,SMAD6"
+85,MITOMYCIN C,MITOMYCIN C,1,other/unannotated,3,2,3,0.6551,0.0351,2.7246,True,True,False,"HAND2,LZTS1,SMAD4","MEF2C,SMAD2"
+86,"2-(2H-benzo[b][1,4]oxazin-4(3H)-yl)-N-benzyl-8-methoxyquinazolin-4-amine KUC106573N","2-(2H-benzo[b][1,4]oxazin-4(3H)-yl)-N-benzyl-8-methoxyquinazolin-4-amine KUC106573N",1,other/unannotated,3,0,3,0.6546,0.0374,2.7223,False,False,False,"HAND2,MEF2C,SMAD4",
+87,MLN4924,MLN4924,1,other/unannotated,3,2,3,0.6526,0.0539,2.714,True,True,False,"CHD7,GATA6,MYRF","CREBBP,LZTS1"
+88,JAK3 Inhibitor VI,JAK3 Inhibitor VI,1,other/unannotated,3,1,3,0.6511,0.0476,2.7077,True,False,False,"CHD7,FOXH1,ZNF425",MEF2C
+89,PD-184352,PD-184352,1,other/unannotated,3,4,3,0.6509,0.0476,2.707,True,True,True,"GATA4,LZTR1,SMAD4","FOXH1,KDM5B,PITX2,ZNF425"
+90,S1085,S1085,1,other/unannotated,3,2,3,0.6502,0.0534,2.704,True,True,False,"EOMES,LZTR1,TBX5","EP300,MEIS1"
+91,SB 431542,SB 431542,1,other/unannotated,3,0,3,0.6496,0.0526,2.7015,False,False,False,"EOMES,GATA4,SMAD4",
+92,T8902,T8902,1,other/unannotated,3,0,3,0.6475,0.0611,2.6927,False,False,False,"CHD7,EOMES,ZNF425",
+93,598226,598226,1,other/unannotated,3,2,3,0.6427,0.0659,2.6729,True,True,False,"MYRF,SMAD6,ZNF425","ISL1,LZTS1"
+94,PERIPLOCYMARIN,PERIPLOCYMARIN,1,other/unannotated,3,1,3,0.6424,0.0476,2.6717,True,False,False,"FOXH1,SMAD2,SMAD6",NKX2-5
+95,S1120,S1120,1,other/unannotated,3,1,3,0.6413,0.0326,2.6671,True,False,False,"HAND2,TBX20,TBX5",SMAD3
+96,BETAMETHASONE,BETAMETHASONE;Betamethasone,2,other/unannotated,3,2,3,0.6408,0.0642,2.665,True,True,False,"CHD7,SMAD2,SMAD6","EP300,MEF2C"
+97,NVP-BEZ235,NVP-BEZ235,1,other/unannotated,2,0,3,0.8622,0.0296,2.3905,False,False,False,"CITED2,NKX2-5",
+98,dinaciclib,dinaciclib,1,other/unannotated,2,2,3,0.8574,0.0374,2.3773,True,True,False,"CITED2,MEF2C","CHD7,EOMES"
+99,PFI-1,PFI-1,1,other/unannotated,2,0,3,0.8361,0.0611,2.3182,False,False,False,"KDM5B,TBX5",
+100,TL_HRAS26,TL_HRAS26,1,other/unannotated,2,1,3,0.8039,0.0569,2.2288,True,False,False,"CREBBP,SMAD2",TBX5
+101,Dorsomorphin dihydrochloride,Dorsomorphin dihydrochloride,1,other/unannotated,2,5,3,0.7916,0.0923,2.1948,True,True,False,"SMAD2,SMAD3","CHD7,HAND2,MEF2C,SMAD2,SMAD4"
+102,Fluticasone propionate,Fluticasone propionate,1,other/unannotated,2,1,2,0.6666,0.0326,1.4647,True,False,False,"SMAD4,TBX20",CREBBP
+103,NVP-BGT226,NVP-BGT226,1,other/unannotated,2,2,2,0.6652,0.0374,1.4617,True,True,False,"ISL1,MEF2C","FOXH1,HAND2"
+104,CYMARIN,CYMARIN,1,other/unannotated,2,0,2,0.6641,0.0351,1.4591,False,False,False,"CREBBP,LZTS1",
+105,BNTX maleate,BNTX maleate,1,other/unannotated,2,1,2,0.6641,0.0351,1.4591,True,False,False,"CREBBP,LZTS1",NKX2-5
+106,Taxol,Taxol,1,other/unannotated,2,1,2,0.6629,0.0397,1.4565,True,False,False,"CITED2,FOXH1",MEF2C
+107,Rottlerin,Rottlerin,1,other/unannotated,2,0,2,0.6628,0.0326,1.4563,False,False,False,"CHD7,TBX20",
+108,XMD-1150,XMD-1150,1,other/unannotated,2,2,2,0.6623,0.0335,1.4552,True,True,False,"FOXH1,ISL1","PITX2,SMAD6"
+109,NP-001236,NP-001236,1,other/unannotated,2,1,2,0.6622,0.0429,1.455,True,False,False,"CITED2,GATA4",GATA6
+110,QS 11,QS 11,1,other/unannotated,2,1,2,0.6615,0.0296,1.4535,True,False,False,"NKX2-5,PITX2",LZTR1
+111,lapatinib,lapatinib,1,other/unannotated,2,0,2,0.6603,0.0345,1.4509,False,False,False,"LZTR1,NKX2-5",
+112,RHODOMYRTOXIN B,RHODOMYRTOXIN B,1,other/unannotated,2,0,2,0.6599,0.0455,1.45,False,False,False,"EP300,MEF2A",
+113,VU0365114-2,VU0365114-2,1,other/unannotated,2,0,2,0.6598,0.0296,1.4497,False,False,False,"GATA6,NKX2-5",
+114,HY-10459,HY-10459,1,other/unannotated,2,1,2,0.6596,0.0439,1.4492,True,False,False,"CITED2,LZTS1",GATA6
+115,KIN001-043,KIN001-043,1,other/unannotated,2,3,2,0.659,0.0372,1.4479,True,True,False,"SMAD4,TBX20","LZTS1,MEF2A,PITX2"
+116,TW 37,TW 37,1,other/unannotated,2,3,2,0.6589,0.0455,1.4477,True,True,False,"MEF2A,TBX5","CITED2,KDM5B,SMAD2"
+117,MENADIONE,MENADIONE,1,other/unannotated,2,3,2,0.6588,0.0452,1.4475,True,True,False,"EP300,MYRF","LZTR1,MEF2A,SMAD4"
+118,Salermide,Salermide,1,other/unannotated,2,2,2,0.6588,0.0452,1.4475,True,True,False,"EP300,MYRF","SMAD4,TBX5"
+119,tanespimycin,tanespimycin,1,other/unannotated,2,3,2,0.6586,0.0372,1.4471,True,True,False,"MEF2A,TBX20","LZTS1,MYRF,PITX2"
+120,PD 407824,PD 407824,1,other/unannotated,2,1,2,0.6583,0.0455,1.4465,True,False,False,"CHD7,MEF2A",TBX5
+121,neratinib,neratinib,1,other/unannotated,2,1,2,0.6578,0.0296,1.4453,True,False,False,"EOMES,NKX2-5",FOXH1
+122,N-((1H-benzo[d]imidazol-2-yl)methyl)-2-morpholino-9-(thiophen-3-yl)-9H-purin-6-amine,N-((1H-benzo[d]imidazol-2-yl)methyl)-2-morpholino-9-(thiophen-3-yl)-9H-purin-6-amine,1,other/unannotated,2,0,2,0.6578,0.0452,1.4453,False,False,False,"CREBBP,EP300",
+123,mw-A1-12,mw-A1-12,1,other/unannotated,2,1,2,0.6568,0.0479,1.4432,True,False,False,"CREBBP,MYRF",NKX2-5
+124,VX-680,VX-680,1,other/unannotated,2,1,2,0.6567,0.0483,1.4429,True,False,False,"CREBBP,MEIS1",HAND2
+125,H7270,H7270,1,other/unannotated,2,1,2,0.6565,0.0439,1.4426,True,False,False,"LZTS1,PITX2",CREBBP
+126,PX12,PX12,1,other/unannotated,2,2,2,0.6562,0.0455,1.4418,True,True,False,"MEF2A,ZNF425","KDM5B,MYRF"
+127,MK-0591,MK-0591,1,other/unannotated,2,2,2,0.6562,0.0455,1.4418,True,True,False,"MEF2A,ZNF425","MEIS1,SMAD6"
+128,Malonoben,Malonoben,1,other/unannotated,2,1,2,0.6559,0.0526,1.4411,True,False,False,"CHD7,SMAD4",SMAD2
+129,JNK-IN-5A,JNK-IN-5A,1,other/unannotated,2,0,2,0.6557,0.0394,1.4407,False,False,False,"NKX2-5,TBX5",
+130,HY-10005,HY-10005,1,other/unannotated,2,1,2,0.6555,0.053,1.4403,True,False,False,"CITED2,FOXH1",ISL1
+131,PUROMYCIN HYDROCHLORIDE,PUROMYCIN HYDROCHLORIDE,1,other/unannotated,2,0,2,0.6548,0.0419,1.4388,False,False,False,"MYRF,ZNF425",
+132,Homoharringtonine,Homoharringtonine,1,other/unannotated,2,4,2,0.6538,0.0476,1.4366,True,True,False,"EOMES,GATA4","CREBBP,EOMES,MEIS1,SMAD2"
+133,2-Chloro-7-methoxyphenothiazine,2-Chloro-7-methoxyphenothiazine,1,other/unannotated,2,0,2,0.6535,0.0476,1.436,False,False,False,"GATA4,GATA6",
+134,EI-293,EI-293,1,other/unannotated,2,1,2,0.6529,0.0539,1.4347,True,False,False,"MEIS1,MYRF",ISL1
+135,auranofin,auranofin,1,other/unannotated,2,3,2,0.6527,0.0479,1.4342,True,True,False,"MYRF,TBX5","GATA6,MEF2A,TBX20"
+136,PF-562271,PF-562271,1,other/unannotated,2,2,2,0.6527,0.0553,1.4341,True,True,False,"EP300,SMAD4","EOMES,SMAD6"
+137,dabrafenib,dabrafenib,1,other/unannotated,2,0,2,0.6527,0.0552,1.4341,False,False,False,"MEIS1,SMAD3",
+138,YM-155,YM-155,1,other/unannotated,2,3,2,0.6526,0.0479,1.4338,True,True,False,"MYRF,SMAD3","EOMES,SMAD2,SMAD4"
+139,Digoxigenin,Digoxigenin,1,other/unannotated,2,2,2,0.6522,0.0571,1.433,True,True,False,"SMAD6,ZNF425","CHD7,GATA4"
+140,THZ-2-98-01,THZ-2-98-01,1,other/unannotated,2,0,2,0.6518,0.0526,1.4322,False,False,False,"GATA6,SMAD4",
+141,ABT-888 (Veliparib),ABT-888 (Veliparib),1,other/unannotated,2,0,2,0.6518,0.0526,1.4322,False,False,False,"GATA6,SMAD4",
+142,saracatinib,saracatinib,1,other/unannotated,2,5,2,0.6516,0.0556,1.4318,True,True,False,"CHD7,PITX2","FOXH1,GATA4,HAND2,TBX20,ZNF425"
+143,PHA-767491,PHA-767491,1,other/unannotated,2,0,2,0.6515,0.0479,1.4314,False,False,False,"EOMES,MYRF",
+144,AG 592,AG 592,1,other/unannotated,2,0,2,0.6509,0.0552,1.4302,False,False,False,"GATA6,MEIS1",
+145,mocetinostat,mocetinostat,1,other/unannotated,2,5,2,0.6508,0.0526,1.4299,True,True,False,"KDM5B,LZTR1","GATA4,MEF2C,SMAD3,SMAD4,TBX5"
+146,Na-Tosyl-Phe Chloromethyl Ketone,Na-Tosyl-Phe Chloromethyl Ketone,1,other/unannotated,2,0,2,0.6503,0.0511,1.429,False,False,False,"EOMES,MEF2A",
+147,Bisacodyl,Bisacodyl,1,other/unannotated,2,0,2,0.6501,0.0556,1.4283,False,False,False,"PITX2,ZNF425",
+148,PK-11195,PK-11195,1,other/unannotated,2,4,2,0.6497,0.0611,1.4276,True,True,False,"CHD7,ZNF425","EP300,SMAD2,SMAD6,TBX5"
+149,AMSACRINE,AMSACRINE,1,other/unannotated,2,1,2,0.6492,0.0534,1.4264,True,False,False,"CHD7,TBX5",SMAD3
+150,ARP 101,ARP 101,1,other/unannotated,2,2,2,0.648,0.0615,1.4239,True,True,False,"SMAD3,ZNF425","NKX2-5,SMAD2"
+151,CHR 2797,CHR 2797,1,other/unannotated,2,4,2,0.6474,0.055,1.4226,True,True,False,"CHD7,HAND2","EP300,LZTR1,MEIS1,MYRF"
+152,Puromycin dihydrochloride,Puromycin dihydrochloride,1,other/unannotated,2,0,2,0.6469,0.0476,1.4215,False,False,False,"FOXH1,SMAD6",
+153,belinostat,belinostat,1,other/unannotated,2,2,2,0.6469,0.0611,1.4213,True,True,False,"EOMES,TBX5","LZTR1,SMAD3"
+154,Thiostrepton,Thiostrepton,1,other/unannotated,2,0,2,0.6429,0.0687,1.4127,False,False,False,"SMAD6,ZNF425",
+155,B675700.cdx,B675700.cdx,1,other/unannotated,2,4,2,0.6429,0.0687,1.4127,True,True,False,"SMAD6,ZNF425","ISL1,SMAD2,SMAD6,TBX20"
+156,SB-203580,SB-203580,1,other/unannotated,2,1,2,0.6422,0.0687,1.4111,True,False,False,"KDM5B,TBX5",SMAD3
+157,WZ-4-145,WZ-4-145,1,other/unannotated,2,1,2,0.6414,0.0569,1.4094,True,False,False,"CREBBP,HAND2",TBX20
+158,Clobetasol propionate,CLOBETASOL PROPIONATE;Clobetasol propionate,2,other/unannotated,2,1,2,0.6409,0.1053,1.4082,True,False,False,"MEF2A,SMAD2",PITX2
+159,NICLOSAMIDE,NICLOSAMIDE,1,other/unannotated,2,2,2,0.6409,0.0455,1.4082,True,True,False,"MEF2A,SMAD2","MYRF,SMAD4"
+160,MEFEXAMIDE,MEFEXAMIDE,1,other/unannotated,2,0,2,0.6402,0.0476,1.4066,False,False,False,"GATA4,SMAD2",
+161,Fluspirilen,Fluspirilen,1,other/unannotated,2,0,2,0.6401,0.0609,1.4063,False,False,False,"HAND2,KDM5B",
+162,Ro 31-8220 mesylate,Ro 31-8220 mesylate,1,other/unannotated,2,0,2,0.6397,0.0488,1.4057,False,False,False,"CREBBP,SMAD2",
+163,"L-690,488","L-690,488",1,other/unannotated,2,0,2,0.6394,0.0769,1.4048,False,False,False,"HAND2,KDM5B",
+164,GDC-0980,GDC-0980,1,other/unannotated,2,2,2,0.6387,0.0732,1.4033,True,True,False,"CREBBP,ZNF425","FOXH1,GATA6"
+165,SB 218078,SB 218078,1,other/unannotated,2,0,2,0.6384,0.0526,1.4028,False,False,False,"SMAD2,SMAD4",
+166,DEXAMETHASONE ACETATE,DEXAMETHASONE ACETATE;Dexamethasone acetate,2,other/unannotated,2,1,2,0.6335,0.1053,1.392,True,False,False,"SMAD2,SMAD6",ISL1
+167,AT-7519,AT-7519,1,other/unannotated,2,2,2,0.6265,0.0345,1.3765,True,True,False,"NKX2-5,SMAD2","LZTR1,ZNF425"
+168,HY-11001,HY-11001,1,other/unannotated,2,1,2,0.6187,0.0569,1.3594,True,False,False,"CREBBP,SMAD2",GATA4
+169,HG-6-64-01,HG-6-64-01,1,other/unannotated,1,1,2,1.0575,0.0374,1.1618,True,False,False,MEF2C,LZTS1
+170,torin-1,torin-1,1,other/unannotated,1,1,2,1.0546,0.0374,1.1586,True,False,False,MEF2C,CITED2
+171,"Ingenol 3, 20-dibenzoate","Ingenol 3, 20-dibenzoate",1,other/unannotated,1,7,2,1.0375,0.0556,1.1398,True,False,False,PITX2,"EOMES,GATA4,LZTR1,MEF2A,MEF2C,MEIS1,TBX5"
+172,NCGC00165289-01,NCGC00165289-01,1,other/unannotated,1,0,2,1.0357,0.0534,1.1379,False,False,False,TBX5,
+173,Pimozide,Pimozide,1,other/unannotated,1,0,2,1.031,0.0615,1.1327,False,False,False,SMAD3,
+174,Purvalanol A,Purvalanol A,1,other/unannotated,1,0,2,0.9829,0.1053,1.0799,False,False,False,SMAD2,
+175,LY 303511,LY 303511,1,other/unannotated,1,0,1,0.6733,0.0287,0.4667,False,False,False,ISL1,
+176,thioridazine,thioridazine,1,other/unannotated,1,0,1,0.6733,0.0287,0.4667,False,False,False,ISL1,
+177,"Methyl 2,5-dihydroxycinnamate","Methyl 2,5-dihydroxycinnamate",1,other/unannotated,1,1,1,0.6733,0.0287,0.4667,True,False,False,ISL1,NKX2-5
+178,Hinokitiol,Hinokitiol,1,other/unannotated,1,0,1,0.6733,0.0287,0.4667,False,False,False,ISL1,
+179,AZD8055,AZD8055,1,other/unannotated,1,3,1,0.6733,0.0287,0.4667,True,False,False,ISL1,"GATA4,GATA6,HAND2"
+180,QUINACRINE HYDROCHLORIDE,QUINACRINE HYDROCHLORIDE,1,other/unannotated,1,9,1,0.6733,0.0287,0.4667,True,False,False,ISL1,"CHD7,GATA4,HAND2,LZTS1,MEIS1,NKX2-5,SMAD2,SMAD6,TBX20"
+181,ALBENDAZOLE,ALBENDAZOLE,1,other/unannotated,1,0,1,0.6733,0.0287,0.4667,False,False,False,ISL1,
+182,ZM 336372,ZM 336372,1,other/unannotated,1,0,1,0.6733,0.0287,0.4667,False,False,False,ISL1,
+183,TC 2559 difumarate,TC 2559 difumarate,1,other/unannotated,1,0,1,0.6733,0.0287,0.4667,False,False,False,ISL1,
+184,"""""""N-[4-(1,1,1,3,3,3-hexafluoro-2-hydroxypropan-2-yl)phenyl]-5-pyridin-2-ylthiophene-2-sulfonamide""""""","""""""N-[4-(1,1,1,3,3,3-hexafluoro-2-hydroxypropan-2-yl)phenyl]-5-pyridin-2-ylthiophene-2-sulfonamide""""""",1,other/unannotated,1,0,1,0.6726,0.0296,0.4662,False,False,False,NKX2-5,
+185,CHLOROXINE,CHLOROXINE,1,other/unannotated,1,0,1,0.6726,0.0296,0.4662,False,False,False,NKX2-5,
+186,dexamethasone,dexamethasone,1,other/unannotated,1,0,1,0.6726,0.0296,0.4662,False,False,False,NKX2-5,
+187,TENIPOSIDE,TENIPOSIDE,1,other/unannotated,1,3,1,0.6726,0.0296,0.4662,True,False,False,NKX2-5,"CITED2,LZTS1,ZNF425"
+188,4-Demethoxydaunorubicin hydrochloride (65),4-Demethoxydaunorubicin hydrochloride (65),1,other/unannotated,1,1,1,0.6726,0.0296,0.4662,True,False,False,NKX2-5,LZTS1
+189,PP-30,PP-30,1,other/unannotated,1,1,1,0.6726,0.0296,0.4662,True,False,False,NKX2-5,LZTS1
+190,GSK-690693,GSK-690693,1,other/unannotated,1,2,1,0.6726,0.0296,0.4662,True,False,False,NKX2-5,"CITED2,MYRF"
+191,JWE-035,JWE-035,1,other/unannotated,1,2,1,0.6726,0.0296,0.4662,True,False,False,NKX2-5,"CITED2,EP300"
+192,Nutlin-3,Nutlin-3,1,other/unannotated,1,2,1,0.6709,0.0321,0.465,True,False,False,MEF2C,"CREBBP,LZTS1"
+193,"VEGF Receptor 3 Kinase Inhibitor, MAZ51","VEGF Receptor 3 Kinase Inhibitor, MAZ51",1,other/unannotated,1,0,1,0.6709,0.0321,0.465,False,False,False,MEF2C,
+194,Inhibitor BEC hydrochloride,Inhibitor BEC hydrochloride,1,other/unannotated,1,0,1,0.6706,0.0326,0.4648,False,False,False,TBX20,
+195,HTMT dimaleate,HTMT dimaleate,1,other/unannotated,1,0,1,0.6706,0.0326,0.4648,False,False,False,TBX20,
+196,TGX-115,TGX-115,1,other/unannotated,1,0,1,0.6706,0.0326,0.4648,False,False,False,TBX20,
+197,S1036,S1036,1,other/unannotated,1,0,1,0.6706,0.0326,0.4648,False,False,False,TBX20,
+198,AZD-7545-A,AZD-7545-A,1,other/unannotated,1,0,1,0.6706,0.0326,0.4648,False,False,False,TBX20,
+199,DL-PDMP,DL-PDMP,1,other/unannotated,1,0,1,0.6699,0.0335,0.4644,False,False,False,ISL1,
+200,BS-181,BS-181,1,other/unannotated,1,0,1,0.6699,0.0335,0.4644,False,False,False,ISL1,
+201,BMS-345541,BMS-345541,1,other/unannotated,1,2,1,0.6699,0.0335,0.4644,True,False,False,ISL1,"MEF2C,SMAD4"
+202,ALW-II-38-3,ALW-II-38-3,1,other/unannotated,1,1,1,0.6699,0.0335,0.4644,True,False,False,ISL1,GATA4
+203,GSK-1070916,GSK-1070916,1,other/unannotated,1,1,1,0.6699,0.0335,0.4644,True,False,False,ISL1,EP300
+204,LDN-193189,LDN-193189,1,other/unannotated,1,1,1,0.6699,0.0335,0.4644,True,False,False,ISL1,CITED2
+205,Biperiden hydrochloride,Biperiden hydrochloride,1,other/unannotated,1,0,1,0.6699,0.0335,0.4644,False,False,False,ISL1,
+206,PP-110,PP-110,1,other/unannotated,1,2,1,0.6692,0.0345,0.4639,True,False,False,NKX2-5,"GATA6,LZTR1"
+207,calyculin A,calyculin A,1,other/unannotated,1,0,1,0.6688,0.0351,0.4636,False,False,False,LZTS1,
+208,ROSIGLITAZONE,ROSIGLITAZONE,1,other/unannotated,1,0,1,0.6688,0.0351,0.4636,False,False,False,LZTS1,
+209,SU 4312,SU 4312,1,other/unannotated,1,0,1,0.6688,0.0351,0.4636,False,False,False,LZTS1,
+210,FENBENDAZOLE,FENBENDAZOLE,1,other/unannotated,1,0,1,0.6688,0.0351,0.4636,False,False,False,LZTS1,
+211,ERYTHROSINE SODIUM,ERYTHROSINE SODIUM,1,other/unannotated,1,0,1,0.6688,0.0351,0.4636,False,False,False,LZTS1,
+212,XMD-885,XMD-885,1,other/unannotated,1,2,1,0.6672,0.0374,0.4625,True,False,False,MEF2C,"CITED2,MYRF"
+213,RAF 265,RAF 265,1,other/unannotated,1,0,1,0.6672,0.0374,0.4625,False,False,False,MEF2C,
+214,niguldipine hydrochloride,niguldipine hydrochloride,1,other/unannotated,1,1,1,0.6672,0.0374,0.4625,True,False,False,MEF2C,GATA6
+215,vinorelbine,vinorelbine,1,other/unannotated,1,0,1,0.6666,0.0383,0.4621,False,False,False,ISL1,
+216,SGI-1776,SGI-1776,1,other/unannotated,1,2,1,0.6666,0.0383,0.4621,True,False,False,ISL1,"FOXH1,LZTR1"
+217,NVP-TAE226,NVP-TAE226,1,other/unannotated,1,0,1,0.6658,0.0394,0.4615,False,False,False,NKX2-5,
+218,PIPLARTINE,PIPLARTINE,1,other/unannotated,1,0,1,0.6656,0.0397,0.4614,False,False,False,CITED2,
+219,BX-795,BX-795,1,other/unannotated,1,1,1,0.6656,0.0397,0.4614,True,False,False,CITED2,HAND2
+220,Z-Leu3-VS,Z-Leu3-VS,1,other/unannotated,1,1,1,0.6656,0.0397,0.4614,True,False,False,CITED2,ISL1
+221,PIK-90,PIK-90,1,other/unannotated,1,1,1,0.6656,0.0397,0.4614,True,False,False,CITED2,GATA6
+222,METHYLENE BLUE,METHYLENE BLUE,1,other/unannotated,1,1,1,0.6641,0.0419,0.4603,True,False,False,MYRF,MEIS1
+223,NSC 663284,NSC 663284,1,other/unannotated,1,1,1,0.6641,0.0419,0.4603,True,False,False,MYRF,SMAD6
+224,Benzopurpurin (B),Benzopurpurin (B),1,other/unannotated,1,0,1,0.6641,0.0419,0.4603,False,False,False,MYRF,
+225,Aminopurvalanol A,Aminopurvalanol A,1,other/unannotated,1,0,1,0.6635,0.0428,0.4599,False,False,False,MEF2C,
+226,CHIR-99021,CHIR-99021,1,other/unannotated,1,1,1,0.6635,0.0428,0.4599,True,False,False,MEF2C,CREBBP
+227,OTSSP167,OTSSP167,1,other/unannotated,1,0,1,0.6635,0.0428,0.4599,False,False,False,MEF2C,
+228,SB 216763,SB 216763,1,other/unannotated,1,0,1,0.6635,0.0428,0.4599,False,False,False,MEF2C,
+229,SIMVASTATIN,SIMVASTATIN,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+230,NCGC00188714-01,NCGC00188714-01,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+231,BMS-754807,BMS-754807,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+232,FLUVASTATIN,FLUVASTATIN,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+233,DG-041,DG-041,1,other/unannotated,1,1,1,0.6634,0.0429,0.4598,True,False,False,GATA4,EP300
+234,NCGC00241435-01,NCGC00241435-01,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+235,Kenpaullone,Kenpaullone,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+236,17757146,17757146,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+237,RG-14620,RG-14620,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+238,BMY 45778,BMY 45778,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+239,GR 103691,GR 103691,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+240,NNC 55-0396 dihydrochloride,NNC 55-0396 dihydrochloride,1,other/unannotated,1,0,1,0.6634,0.0429,0.4598,False,False,False,GATA4,
+241,NSC 3852,NSC 3852,1,other/unannotated,1,0,1,0.6633,0.0431,0.4597,False,False,False,ISL1,
+242,flunisolide,flunisolide,1,other/unannotated,1,1,1,0.6627,0.0439,0.4594,True,False,False,LZTS1,MYRF
+243,"R(-)-2,10,11-TRIHYDROXYAPORPHINE","R(-)-2,10,11-TRIHYDROXYAPORPHINE",1,other/unannotated,1,0,1,0.6627,0.0439,0.4594,False,False,False,LZTS1,
+244,Ifenprodil tartrate,Ifenprodil tartrate,1,other/unannotated,1,0,1,0.6627,0.0439,0.4594,False,False,False,LZTS1,
+245,Akt inhibitor X,Akt inhibitor X,1,other/unannotated,1,0,1,0.6627,0.0439,0.4594,False,False,False,LZTS1,
+246,"2,6-difluoro-N-{4-[2,2,2-trifluoro-1-hydroxy-1-(trifluoromethyl)ethyl]phenyl}benzamide","2,6-difluoro-N-{4-[2,2,2-trifluoro-1-hydroxy-1-(trifluoromethyl)ethyl]phenyl}benzamide",1,other/unannotated,1,0,1,0.6627,0.0439,0.4594,False,False,False,LZTS1,
+247,AT-CSC-18 BRD-K01121114,AT-CSC-18 BRD-K01121114,1,other/unannotated,1,0,1,0.6627,0.0439,0.4594,False,False,False,LZTS1,
+248,NCGC00241071-01,NCGC00241071-01,1,other/unannotated,1,0,1,0.6627,0.0439,0.4594,False,False,False,LZTS1,
+249,F1566-0341,F1566-0341,1,other/unannotated,1,1,1,0.6627,0.0439,0.4594,True,False,False,LZTS1,LZTR1
+250,L-sulforophane,L-sulforophane,1,other/unannotated,1,0,1,0.6627,0.0439,0.4594,False,False,False,LZTS1,
+251,EMETINE HYDROCHLORIDE,EMETINE HYDROCHLORIDE,1,other/unannotated,1,1,1,0.6627,0.0439,0.4594,True,False,False,LZTS1,MEF2A
+252,MST- 312,MST- 312,1,other/unannotated,1,2,1,0.6618,0.0452,0.4587,True,False,False,EP300,"CREBBP,SMAD4"
+253,AMG 9810,AMG 9810,1,other/unannotated,1,0,1,0.6618,0.0452,0.4587,False,False,False,EP300,
+254,NCGC00183690-01,NCGC00183690-01,1,other/unannotated,1,0,1,0.6618,0.0452,0.4587,False,False,False,EP300,
+255,S1003,S1003,1,other/unannotated,1,2,1,0.6618,0.0452,0.4587,True,False,False,EP300,"KDM5B,TBX5"
+256,S1053,S1053,1,other/unannotated,1,1,1,0.6618,0.0452,0.4587,True,False,False,EP300,EOMES
+257,BUDESONIDE,BUDESONIDE,1,other/unannotated,1,0,1,0.6616,0.0455,0.4586,False,False,False,MEF2A,
+258,EPIRUBICIN HYDROCHLORIDE,EPIRUBICIN HYDROCHLORIDE,1,other/unannotated,1,2,1,0.6616,0.0455,0.4586,True,False,False,MEF2A,"EP300,ZNF425"
+259,"""""""2-[(chloroacetyl)(3,4-dimethylphenyl)amino]-N-cyclohexyl-2-pyridin-3-ylacetamide""""""","""""""2-[(chloroacetyl)(3,4-dimethylphenyl)amino]-N-cyclohexyl-2-pyridin-3-ylacetamide""""""",1,other/unannotated,1,1,1,0.6616,0.0455,0.4586,True,False,False,MEF2A,EP300
+260,YM-201636,YM-201636,1,other/unannotated,1,2,1,0.6616,0.0455,0.4586,True,False,False,MEF2A,"KDM5B,TBX5"
+261,2-morpholino-N-((4-nitro-1H-benzo[d]imidazol-2-yl)methyl)-9-(thiophen-3-yl)-9H-purin-6-amine,2-morpholino-N-((4-nitro-1H-benzo[d]imidazol-2-yl)methyl)-9-(thiophen-3-yl)-9H-purin-6-amine,1,other/unannotated,1,0,1,0.661,0.0464,0.4582,False,False,False,CITED2,
+262,656402-250MG,656402-250MG,1,other/unannotated,1,2,1,0.661,0.0464,0.4582,True,False,False,CITED2,"ISL1,KDM5B"
+263,2-morpholino-N-((5-nitro-1H-benzo[d]imidazol-2-yl)methyl)-9-(thiophen-3-yl)-9H-purin-6-amine,2-morpholino-N-((5-nitro-1H-benzo[d]imidazol-2-yl)methyl)-9-(thiophen-3-yl)-9H-purin-6-amine,1,other/unannotated,1,2,1,0.661,0.0464,0.4582,True,False,False,CITED2,"LZTR1,LZTS1"
+264,BMS509744,BMS509744,1,other/unannotated,1,0,1,0.661,0.0464,0.4582,False,False,False,CITED2,
+265,Daunorubicin hydrochloride,Daunorubicin hydrochloride,1,other/unannotated,1,0,1,0.661,0.0464,0.4582,False,False,False,CITED2,
+266,KUC104495 KUC104495N,KUC104495 KUC104495N,1,other/unannotated,1,1,1,0.661,0.0464,0.4582,True,False,False,CITED2,CHD7
+267,NCGC00188535-01,NCGC00188535-01,1,other/unannotated,1,1,1,0.661,0.0464,0.4582,True,False,False,CITED2,MEF2A
+268,Digitoxigenin,Digitoxigenin,1,other/unannotated,1,1,1,0.661,0.0464,0.4582,True,False,False,CITED2,SMAD2
+269,MG-132,MG-132,1,other/unannotated,1,0,1,0.6602,0.0476,0.4576,False,False,False,FOXH1,
+270,ALTRENOGEST,ALTRENOGEST,1,other/unannotated,1,0,1,0.6602,0.0476,0.4576,False,False,False,FOXH1,
+271,curcumin,curcumin,1,other/unannotated,1,4,1,0.6602,0.0476,0.4576,True,False,False,FOXH1,"EOMES,GATA4,ISL1,SMAD2"
+272,SU11652,SU11652,1,other/unannotated,1,3,1,0.6602,0.0476,0.4576,True,False,False,FOXH1,"HAND2,MEF2A,MEIS1"
+273,NP-004121,NP-004121,1,other/unannotated,1,0,1,0.6602,0.0476,0.4576,False,False,False,GATA4,
+274,Strophanthidin,Strophanthidin,1,other/unannotated,1,0,1,0.6602,0.0476,0.4576,False,False,False,FOXH1,
+275,cyclosporin A,cyclosporin A,1,other/unannotated,1,0,1,0.6602,0.0476,0.4576,False,False,False,FOXH1,
+276,NCGC00182609-01,NCGC00182609-01,1,other/unannotated,1,1,1,0.6599,0.0479,0.4574,True,False,False,MYRF,KDM5B
+277,HY-50878,HY-50878,1,other/unannotated,1,0,1,0.6599,0.0479,0.4574,False,False,False,MYRF,
+278,"2-Dichloromethyl-4-ethylsulfanyl-6-phenyl-[1,3,5]triazine MLS-0208612.0001","2-Dichloromethyl-4-ethylsulfanyl-6-phenyl-[1,3,5]triazine MLS-0208612.0001",1,other/unannotated,1,0,1,0.6599,0.0479,0.4574,False,False,False,MYRF,
+279,PLX-4720,PLX-4720,1,other/unannotated,1,2,1,0.6597,0.0483,0.4572,True,False,False,MEIS1,"FOXH1,ZNF425"
+280,SB 366791,SB 366791,1,other/unannotated,1,0,1,0.6597,0.0483,0.4572,False,False,False,MEIS1,
+281,canertinib,canertinib,1,other/unannotated,1,1,1,0.6597,0.0483,0.4572,True,False,False,MEIS1,FOXH1
+282,HY-11004,HY-11004,1,other/unannotated,1,0,1,0.6597,0.0483,0.4572,False,False,False,MEIS1,
+283,entinostat,entinostat,1,other/unannotated,1,2,1,0.6597,0.0483,0.4572,True,False,False,MEIS1,"GATA4,LZTS1"
+284,KIN001-265,KIN001-265,1,other/unannotated,1,0,1,0.6597,0.0483,0.4572,False,False,False,MEIS1,
+285,AS-601245,AS-601245,1,other/unannotated,1,0,1,0.6597,0.0483,0.4572,False,False,False,MEIS1,
+286,vemurafenib,vemurafenib,1,other/unannotated,1,1,1,0.6597,0.0483,0.4572,True,False,False,MEIS1,CITED2
+287,PI 828,PI 828,1,other/unannotated,1,1,1,0.6593,0.0488,0.457,True,False,False,CREBBP,SMAD6
+288,sb 225002,sb 225002,1,other/unannotated,1,1,1,0.6593,0.0488,0.457,True,False,False,CREBBP,MEIS1
+289,Mevastatin,Mevastatin,1,other/unannotated,1,1,1,0.6593,0.0488,0.457,True,False,False,CREBBP,GATA6
+290,(+)-JQ1,(+)-JQ1,1,other/unannotated,1,2,1,0.6577,0.0511,0.4559,True,False,False,MEF2A,"CITED2,EP300"
+291,TRIAMCINOLONE,TRIAMCINOLONE,1,other/unannotated,1,0,1,0.6577,0.0511,0.4559,False,False,False,MEF2A,
+292,10006350,10006350,1,other/unannotated,1,0,1,0.6568,0.0524,0.4553,False,False,False,GATA4,
+293,Norethynodrel,Norethynodrel,1,other/unannotated,1,2,1,0.6568,0.0524,0.4553,True,False,False,GATA4,"HAND2,NKX2-5"
+294,MK-2206,MK-2206,1,other/unannotated,1,2,1,0.6567,0.0526,0.4552,True,False,False,SMAD4,"MEF2C,TBX5"
+295,SPB02303,SPB02303,1,other/unannotated,1,0,1,0.6567,0.0526,0.4552,False,False,False,LZTR1,
+296,S1020,S1020,1,other/unannotated,1,0,1,0.6567,0.0526,0.4552,False,False,False,LZTR1,
+297,LY 364947,LY 364947,1,other/unannotated,1,0,1,0.6567,0.0526,0.4552,False,False,False,SMAD4,
+298,PF3845,PF3845,1,other/unannotated,1,0,1,0.6567,0.0526,0.4552,False,False,False,LZTS1,
+299,PF-3758309,PF-3758309,1,other/unannotated,1,1,1,0.6567,0.0526,0.4552,True,False,False,SMAD4,CREBBP
+300,MK-1775,MK-1775,1,other/unannotated,1,0,1,0.6567,0.0526,0.4552,False,False,False,SMAD4,
+301,NP-004102,NP-004102,1,other/unannotated,1,0,1,0.6567,0.0526,0.4552,False,False,False,SMAD4,
+302,AZD-7762,AZD-7762,1,other/unannotated,1,2,1,0.6567,0.0526,0.4552,True,False,False,SMAD4,"MYRF,NKX2-5"
+303,NCGC00181799-01,NCGC00181799-01,1,other/unannotated,1,0,1,0.6564,0.053,0.455,False,False,False,CITED2,
+304,NCGC00183255-01,NCGC00183255-01,1,other/unannotated,1,1,1,0.6561,0.0534,0.4548,True,False,False,TBX5,CREBBP
+305,BRAZILIN,BRAZILIN,1,other/unannotated,1,0,1,0.655,0.055,0.454,False,False,False,CHD7,
+306,gemcitabine,gemcitabine,1,other/unannotated,1,0,1,0.655,0.055,0.454,False,False,False,CHD7,
+307,DICHLOROBENZAMIL,DICHLOROBENZAMIL,1,other/unannotated,1,0,1,0.6549,0.0552,0.4539,False,False,False,MEIS1,
+308,Angiogenesis Inhibitor,Angiogenesis Inhibitor,1,other/unannotated,1,0,1,0.6549,0.0552,0.4539,False,False,False,MEIS1,
+309,N-benzyl-2-(indolin-1-yl)quinazolin-4-amine KUC106468N,N-benzyl-2-(indolin-1-yl)quinazolin-4-amine KUC106468N,1,other/unannotated,1,0,1,0.6549,0.0552,0.4539,False,False,False,MEIS1,
+310,PAC 1,PAC 1,1,other/unannotated,1,2,1,0.6548,0.0553,0.4539,True,False,False,EP300,"HAND2,MYRF"
+311,DIGITOXIN,DIGITOXIN,1,other/unannotated,1,2,1,0.6546,0.0556,0.4537,True,False,False,FOXH1,"EOMES,MEF2A"
+312,NCGC00241357-01,NCGC00241357-01,1,other/unannotated,1,0,1,0.6546,0.0556,0.4537,False,False,False,FOXH1,
+313,N-((5-chloro-1H-benzo[d]imidazol-2-yl)methyl)-2-morpholino-9-(thiophen-3-yl)-9H-purin-6-amine,N-((5-chloro-1H-benzo[d]imidazol-2-yl)methyl)-2-morpholino-9-(thiophen-3-yl)-9H-purin-6-amine,1,other/unannotated,1,0,1,0.6537,0.0569,0.4531,False,False,False,CREBBP,
+314,erastin,erastin,1,other/unannotated,1,0,1,0.6537,0.0569,0.4531,False,False,False,CREBBP,
+315,NCGC00182371-01,NCGC00182371-01,1,other/unannotated,1,0,1,0.6537,0.0569,0.4531,False,False,False,CREBBP,
+316,NCGC00185684-02,NCGC00185684-02,1,other/unannotated,1,0,1,0.6537,0.0569,0.4531,False,False,False,CREBBP,
+317,PI-103,PI-103,1,other/unannotated,1,1,1,0.6537,0.0569,0.4531,True,False,False,CREBBP,HAND2
+318,UNC0321,UNC0321,1,other/unannotated,1,0,1,0.6537,0.0569,0.4531,False,False,False,CREBBP,
+319,KETOROLAC TROMETHAMINE,KETOROLAC TROMETHAMINE,1,other/unannotated,1,0,1,0.6536,0.0571,0.453,False,False,False,SMAD6,
+320,bufalin,bufalin,1,other/unannotated,1,1,1,0.6536,0.0571,0.453,True,False,False,SMAD6,LZTR1
+321,topotecan hcl,topotecan hcl,1,other/unannotated,1,0,1,0.6536,0.0571,0.453,False,False,False,SMAD6,
+322,buparlisib,buparlisib,1,other/unannotated,1,1,1,0.6516,0.0599,0.4517,True,False,False,MYRF,LZTR1
+323,erlotinib,erlotinib,1,other/unannotated,1,1,1,0.6514,0.0602,0.4515,True,False,False,LZTR1,CHD7
+324,CMPD-1,CMPD-1,1,other/unannotated,1,1,1,0.6509,0.0609,0.4512,True,False,False,KDM5B,MEIS1
+325,NCGC00184834-01,NCGC00184834-01,1,other/unannotated,1,0,1,0.6508,0.0611,0.4511,False,False,False,ZNF425,
+326,2-[(chloroacetyl)(3-chloro-4-methoxyphenyl)amino]-N-(2-phenylethyl)-2-thien-2-ylacetamide,2-[(chloroacetyl)(3-chloro-4-methoxyphenyl)amino]-N-(2-phenylethyl)-2-thien-2-ylacetamide,1,other/unannotated,1,0,1,0.6508,0.0611,0.4511,False,False,False,ZNF425,
+327,oxymetholone,oxymetholone,1,other/unannotated,1,0,1,0.6508,0.0611,0.4511,False,False,False,ZNF425,
+328,"""""""2-(6,6-dimethoxy-3-oxocyclohexa-1,4-dienylcarbamoyl)phenyl acetate GNFk-3""""""","""""""2-(6,6-dimethoxy-3-oxocyclohexa-1,4-dienylcarbamoyl)phenyl acetate GNFk-3""""""",1,other/unannotated,1,0,1,0.6506,0.0614,0.451,False,False,False,SMAD4,
+329,JLK 6,JLK 6,1,other/unannotated,1,0,1,0.6506,0.0614,0.451,False,False,False,SMAD4,
+330,"3,5-dichloro-2-hydroxy-N-(2-methoxy-5-phenylphenyl)benzenesulfonamide","3,5-dichloro-2-hydroxy-N-(2-methoxy-5-phenylphenyl)benzenesulfonamide",1,other/unannotated,1,5,1,0.6505,0.0615,0.4509,True,False,False,SMAD3,"GATA6,KDM5B,LZTS1,MEF2A,MEIS1"
+331,Fenretinide,Fenretinide,1,other/unannotated,1,2,1,0.6505,0.0615,0.4509,True,False,False,SMAD3,"KDM5B,NKX2-5"
+332,TRICIRIBINE,TRICIRIBINE,1,other/unannotated,1,3,1,0.6505,0.0615,0.4509,True,False,False,SMAD3,"GATA4,LZTR1,MEF2C"
+333,MLS-0437446.0001,MLS-0437446.0001,1,other/unannotated,1,2,1,0.6504,0.0617,0.4508,True,False,False,PITX2,"CHD7,MEF2C"
+334,FCCP,FCCP,1,other/unannotated,1,0,1,0.6486,0.0642,0.4496,False,False,False,CHD7,
+335,(-)-Gallocatechin gallate,(-)-Gallocatechin gallate,1,other/unannotated,1,1,1,0.6486,0.0642,0.4496,True,False,False,CHD7,LZTS1
+336,PNU 74654,PNU 74654,1,other/unannotated,1,2,1,0.6486,0.0642,0.4496,True,False,False,CHD7,"EP300,PITX2"
+337,BO2 (inhibits RAD51),BO2 (inhibits RAD51),1,other/unannotated,1,0,1,0.6486,0.0642,0.4496,False,False,False,CHD7,
+338,AZD-6482,AZD-6482,1,other/unannotated,1,0,1,0.6486,0.0642,0.4496,False,False,False,CHD7,
+339,SID 26681509,SID 26681509,1,other/unannotated,1,0,1,0.6486,0.0642,0.4496,False,False,False,CHD7,
+340,2-morpholino-9-(thiophen-3-yl)-N-((5-(trifluoromethyl)-1H-benzo[d]imidazol-2-yl)methyl)-9H-purin-6-amine,2-morpholino-9-(thiophen-3-yl)-N-((5-(trifluoromethyl)-1H-benzo[d]imidazol-2-yl)methyl)-9H-purin-6-amine,1,other/unannotated,1,3,1,0.6481,0.065,0.4492,True,False,False,CREBBP,"ISL1,KDM5B,TBX20"
+341,ZSTK-474,ZSTK-474,1,other/unannotated,1,2,1,0.6481,0.065,0.4492,True,False,False,CREBBP,"FOXH1,GATA6"
+342,Ethisterone,Ethisterone,1,other/unannotated,1,0,1,0.6475,0.0658,0.4488,False,False,False,EOMES,
+343,Strophantine octahydrate,Strophantine octahydrate,1,other/unannotated,1,0,1,0.6469,0.0667,0.4484,False,False,False,GATA6,
+344,S1057,S1057,1,other/unannotated,1,1,1,0.6469,0.0667,0.4484,True,False,False,GATA6,TBX5
+345,DONEPEZIL HYDROCHLORIDE,DONEPEZIL HYDROCHLORIDE,1,other/unannotated,1,2,1,0.6469,0.0667,0.4484,True,False,False,SMAD6,"GATA4,MEIS1"
+346,VU0418947-2,VU0418947-2,1,other/unannotated,1,0,1,0.6469,0.0667,0.4484,False,False,False,GATA6,
+347,Lonidamine,Lonidamine,1,other/unannotated,1,0,1,0.6469,0.0667,0.4484,False,False,False,GATA6,
+348,NP-009169,NP-009169,1,other/unannotated,1,2,1,0.6469,0.0667,0.4484,True,False,False,GATA6,"LZTR1,PITX2"
+349,R3904,R3904,1,other/unannotated,1,0,1,0.6469,0.0667,0.4484,False,False,False,GATA6,
+350,GW 5074,GW 5074,1,other/unannotated,1,0,1,0.6469,0.0667,0.4484,False,False,False,GATA6,
+351,Devazepide,Devazepide,1,other/unannotated,1,0,1,0.6469,0.0667,0.4484,False,False,False,GATA6,
+352,7241-4207,7241-4207,1,other/unannotated,1,0,1,0.6461,0.0679,0.4478,False,False,False,PITX2,
+353,AZD-5438,AZD-5438,1,other/unannotated,1,4,1,0.6461,0.0679,0.4478,True,False,False,PITX2,"LZTS1,PITX2,SMAD4,ZNF425"
+354,Proscillaridin A,Proscillaridin A,1,other/unannotated,1,0,1,0.6461,0.0679,0.4478,False,False,False,PITX2,
+355,Parbendazole,Parbendazole,1,other/unannotated,1,0,1,0.6455,0.0687,0.4474,False,False,False,TBX5,
+356,PERHEXILINE MALEATE,PERHEXILINE MALEATE,1,other/unannotated,1,7,1,0.6452,0.0692,0.4472,True,False,False,SMAD3,"KDM5B,LZTS1,MEF2C,MEIS1,PITX2,SMAD4,SMAD6"
+357,PROSTAGLANDIN A1,PROSTAGLANDIN A1,1,other/unannotated,1,1,1,0.6452,0.0692,0.4472,True,False,False,SMAD3,KDM5B
+358,BYL719,BYL719,1,other/unannotated,1,2,1,0.6452,0.0692,0.4472,True,False,False,SMAD3,"PITX2,TBX20"
+359,chloramphenicol,chloramphenicol,1,other/unannotated,1,1,1,0.6452,0.0692,0.4472,True,False,False,SMAD3,KDM5B
+360,EI-346,EI-346,1,other/unannotated,1,1,1,0.6449,0.0696,0.447,True,False,False,KDM5B,CREBBP
+361,S1122,S1122,1,other/unannotated,1,3,1,0.6443,0.0704,0.4466,True,False,False,EP300,"KDM5B,TBX20,ZNF425"
+362,T5212475,T5212475,1,other/unannotated,1,1,1,0.643,0.0724,0.4457,True,False,False,EOMES,PITX2
+363,"15-Deoxy-?12,14-prostaglandin J2","15-Deoxy-?12,14-prostaglandin J2",1,other/unannotated,1,4,1,0.643,0.0724,0.4457,True,False,False,EOMES,"LZTR1,LZTS1,MYRF,PITX2"
+364,NCGC00182362-01,NCGC00182362-01,1,other/unannotated,1,0,1,0.6423,0.0734,0.4452,False,False,False,CHD7,
+365,gefitinib,gefitinib,1,other/unannotated,1,1,1,0.6405,0.0759,0.444,True,False,False,MEIS1,FOXH1
+366,QL-X-138,QL-X-138,1,other/unannotated,1,3,1,0.6403,0.0763,0.4438,True,False,False,ZNF425,"CITED2,CREBBP,MEF2C"
+367,PI 103 hydrochloride,PI 103 hydrochloride,1,other/unannotated,1,0,1,0.6398,0.0769,0.4435,False,False,False,HAND2,
+368,GSK-2334470,GSK-2334470,1,other/unannotated,1,1,1,0.6398,0.0769,0.4435,True,False,False,HAND2,TBX5
+369,foretinib,foretinib,1,other/unannotated,1,2,1,0.6398,0.0769,0.4435,True,False,False,SMAD3,"HAND2,MYRF"
+370,15-delta prostaglandin J2,15-delta prostaglandin J2,1,other/unannotated,1,0,1,0.6398,0.0769,0.4435,False,False,False,HAND2,
+371,R2146,R2146,1,other/unannotated,1,0,1,0.6398,0.0769,0.4435,False,False,False,HAND2,
+372,Caffeic acid phenethyl ester,Caffeic acid phenethyl ester,1,other/unannotated,1,0,1,0.6339,0.0855,0.4394,False,False,False,EOMES,
+373,8009-6730,8009-6730,1,other/unannotated,1,0,1,0.6292,0.0923,0.4361,False,False,False,HAND2,
+374,BIX-01294,BIX-01294,1,other/unannotated,1,2,1,0.6209,0.1043,0.4303,True,False,False,KDM5B,"GATA4,SMAD3"
+375,BIBR1532,BIBR1532,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+376,Gliquidone,Gliquidone,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+377,GBR 12909 dihydrochloride,GBR 12909 dihydrochloride,1,other/unannotated,1,1,1,0.6202,0.1053,0.4299,True,False,False,SMAD2,NKX2-5
+378,SERTRALINE HYDROCHLORIDE,SERTRALINE HYDROCHLORIDE,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+379,FLUTAMIDE,FLUTAMIDE,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+380,NSC 23766,NSC 23766,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+381,DERACOXIB,DERACOXIB,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+382,Cycloheximide,Cycloheximide,1,other/unannotated,1,4,1,0.6202,0.1053,0.4299,True,False,False,SMAD2,"EP300,MYRF,SMAD2,TBX20"
+383,Halcinonide,Halcinonide,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+384,Helveticoside,Helveticoside,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+385,RALOXIFENE HYDROCHLORIDE,RALOXIFENE HYDROCHLORIDE,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+386,NORTRIPTYLINE,NORTRIPTYLINE,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+387,CGP 57380,CGP 57380,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+388,V-AMA37,V-AMA37,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+389,ROSCOVITINE,ROSCOVITINE,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+390,MEK1/2 Inhibitor,MEK1/2 Inhibitor,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+391,Trapidil,Trapidil,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+392,GSK-3 Inhibitor II,GSK-3 Inhibitor II,1,other/unannotated,1,0,1,0.6202,0.1053,0.4299,False,False,False,SMAD2,
+393,MBCQ,MBCQ,1,other/unannotated,1,0,1,0.5837,0.1579,0.4046,False,False,False,SMAD2,
+394,4-chloro-n-(2-morpholin-4-yl-ethyl)-benzamide,4-chloro-n-(2-morpholin-4-yl-ethyl)-benzamide,1,other/unannotated,1,0,1,0.5837,0.1579,0.4046,False,False,False,SMAD2,
